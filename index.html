@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Atlas: Multi-View System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layouts.css">
+    <link rel="stylesheet" href="css/mobile-feed.css">
+    <link rel="stylesheet" href="css/mobile-carousel.css">
+</head>
+
+<body>
+
+    <!-- Back Btn (Only for Galaxy/Bento Modes) -->
+    <button id="back-btn"
+        class="fixed top-8 left-8 z-50 bg-white/10 px-6 py-2 rounded-full text-white backdrop-blur opacity-0 pointer-events-none transition hover:bg-white/20">
+        <i class="fas fa-arrow-left mr-2"></i> Quay lại
+    </button>
+
+    <!-- UI LAYERS -->
+    <div id="ui-layer">
+        <div id="breadcrumb-container"></div>
+        <div id="theme-btn" class="theme-btn"><i class="fas fa-moon"></i></div>
+        <div id="settings-btn" class="settings-btn"><i class="fas fa-cog"></i></div>
+    </div>
+    <div id="settings-panel">
+        <div class="device-tabs">
+            <div class="device-tab active" data-device="pc"><i class="fas fa-desktop mr-2"></i>PC</div>
+            <div class="device-tab" data-device="mobile"><i class="fas fa-mobile-alt mr-2"></i>Mobile</div>
+        </div>
+
+        <!-- PC SETTINGS -->
+        <div id="pc-settings" class="settings-content">
+            <h3 class="text-xs font-bold text-white/40 uppercase mb-3">Chế độ Xem (View Mode)</h3>
+            <div class="mode-grid">
+                <div class="mode-btn active" data-mode="galaxy">
+                    <i class="fas fa-solar-system mode-icon"></i>
+                    <span class="mode-label">Galaxy</span>
+                </div>
+                <div class="mode-btn" data-mode="bento">
+                    <i class="fas fa-th-large mode-icon"></i>
+                    <span class="mode-label">Bento Grid</span>
+                </div>
+                <div class="mode-btn full-width" data-mode="pyramid">
+                    <i class="fas fa-caret-up mode-icon"></i>
+                    <span class="mode-label">Kim Tự Tháp (Pyramid)</span>
+                </div>
+            </div>
+
+            <h3 class="text-xs font-bold text-white/40 uppercase mb-3 mt-6">Bộ lọc Loại (Filter)</h3>
+            <div id="pc-type-toggles"></div>
+        </div>
+
+        <!-- MOBILE SETTINGS -->
+        <div id="mobile-settings" class="settings-content hidden-tab">
+            <h3 class="text-xs font-bold text-white/40 uppercase mb-3">Giao diện (Layout)</h3>
+            <div class="mode-grid">
+                <div class="mode-btn" data-mode="feed">
+                    <i class="fas fa-stream mode-icon"></i>
+                    <span class="mode-label">News Feed</span>
+                </div>
+                <div class="mode-btn" data-mode="galaxy">
+                    <i class="fas fa-atom mode-icon"></i>
+                    <span class="mode-label">Galaxy Map</span>
+                </div>
+                <div class="mode-btn full-width" data-mode="carousel">
+                    <i class="fas fa-images mode-icon"></i>
+                    <span class="mode-label">Carousel</span>
+                </div>
+            </div>
+
+            <div class="toggle-row border-t border-white/10 pt-4 mt-4">
+                <span class="text-sm text-gray-400">Hiển thị Canvas (Background)</span>
+                <div class="toggle-switch on" data-visual="canvas">
+                    <div class="toggle-knob"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SHARED VISUAL SETTINGS -->
+        <div class="p-5 border-t border-white/10 bg-white/5">
+            <h3 class="text-xs font-bold text-white/40 uppercase mb-3">Hiển thị (Visuals)</h3>
+            <div class="toggle-row">
+                <span class="text-sm text-gray-400">Icon</span>
+                <div class="toggle-switch on" data-visual="icons">
+                    <div class="toggle-knob"></div>
+                </div>
+            </div>
+            <div class="toggle-row">
+                <span class="text-sm text-gray-400">Nhãn (Type)</span>
+                <div class="toggle-switch on" data-visual="type">
+                    <div class="toggle-knob"></div>
+                </div>
+            </div>
+            <div class="toggle-row">
+                <span class="text-sm text-gray-400">Mô tả (Summary)</span>
+                <div class="toggle-switch on" data-visual="summary">
+                    <div class="toggle-knob"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN VIEWPORT -->
+    <div id="viewport">
+        <div id="galaxy">
+            <div class="star-bg"></div>
+            <svg class="orbit-layer" id="lines-layer"></svg>
+            <div id="nodes-layer"></div>
+        </div>
+    </div>
+
+    <!-- Modal Layer (Dynamic) -->
+    <div id="modal-layer" class="fixed inset-0 pointer-events-none z-50 overflow-hidden">
+        <!-- Modals will be spawned here -->
+    </div>
+
+    <!-- Close All Button (Floating) -->
+    <button id="close-all-btn"
+        class="fixed bottom-8 right-8 z-50 bg-red-500/90 hover:bg-red-600 text-white px-6 py-3 rounded-full shadow-2xl font-bold uppercase tracking-wider hidden transition transform hover:scale-105 backdrop-blur-md">
+        <i class="fas fa-times-circle mr-2"></i> Close All
+    </button>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

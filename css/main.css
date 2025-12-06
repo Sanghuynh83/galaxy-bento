@@ -1,0 +1,157 @@
+:root {
+    /* --- LIGHT MODE (DEFAULT) --- */
+    --bg-deep: #f3f4f6;
+    --bg-gradient: radial-gradient(circle at center, #ffffff 0%, #f3f4f6 100%);
+    --text-main: #111827;
+    --text-muted: #6b7280;
+    --accent: #2563eb;
+
+    /* Card Colors (Glassmorphism Light) */
+    --card-bg: rgba(255, 255, 255, 0.9);
+    --card-border: rgba(0, 0, 0, 0.1);
+    --card-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+
+    /* UI Elements */
+    --btn-bg: rgba(0, 0, 0, 0.05);
+    --btn-hover: rgba(0, 0, 0, 0.1);
+    --btn-text: #374151;
+
+    /* Star/Orbit */
+    --line-color: rgba(0, 0, 0, 0.1);
+    --star-opacity: 0.15;
+
+    /* Tier Boxes */
+    --tier-bg: rgba(0, 0, 0, 0.02);
+    --tier-border: rgba(0, 0, 0, 0.05);
+}
+
+[data-theme="dark"] {
+    /* --- DARK MODE --- */
+    --bg-deep: #050505;
+    --bg-gradient: radial-gradient(circle at center, #111 0%, #000 100%);
+    --text-main: #f3f4f6;
+    --text-muted: #9ca3af;
+    --accent: #3b82f6;
+
+    /* Card Colors (Glassmorphism Dark) */
+    --card-bg: rgba(20, 20, 20, 0.8);
+    --card-border: rgba(255, 255, 255, 0.15);
+    --card-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+
+    /* UI Elements */
+    --btn-bg: rgba(255, 255, 255, 0.1);
+    --btn-hover: rgba(255, 255, 255, 0.25);
+    --btn-text: #ffffff;
+
+    /* Star/Orbit */
+    --line-color: rgba(255, 255, 255, 0.2);
+    --star-opacity: 0.15;
+
+    /* Tier Boxes */
+    --tier-bg: rgba(255, 255, 255, 0.02);
+    --tier-border: rgba(255, 255, 255, 0.05);
+}
+
+body,
+html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    /* Default for canvas modes */
+    background-color: var(--bg-deep);
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--text-main);
+    user-select: none;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body.mode-feed {
+    overflow-y: auto;
+    /* Enable scroll for Feed mode */
+}
+
+/* --- VIEWPORT (CANVAS) --- */
+#viewport {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    background: var(--bg-gradient);
+    transition: all 0.5s ease;
+    cursor: grab;
+}
+
+#viewport:active {
+    cursor: grabbing;
+}
+
+/* Feed Mode Overrides */
+body.mode-feed #viewport {
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+    background: var(--bg-body);
+    cursor: default !important;
+}
+
+#galaxy {
+    position: absolute;
+    transform-origin: center center;
+    will-change: transform;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+body.mode-feed #galaxy {
+    position: relative;
+    transform: none !important;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 80px 20px 40px;
+}
+
+/* --- BACKGROUNDS --- */
+.star-bg {
+    position: absolute;
+    top: -200%;
+    left: -200%;
+    width: 500%;
+    height: 500%;
+    background-image: radial-gradient(var(--text-main) 1px, transparent 1px), radial-gradient(var(--line-color) 1px, transparent 1px);
+    background-size: 50px 50px, 150px 150px;
+    opacity: var(--star-opacity);
+    pointer-events: none;
+}
+
+body.mode-feed .star-bg {
+    display: none;
+}
+
+svg.orbit-layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    overflow: visible;
+    pointer-events: none;
+    z-index: 1;
+    transition: opacity 0.5s;
+}
+
+body.mode-feed svg.orbit-layer {
+    opacity: 0;
+}
+
+/* Hide Canvas Elements */
+#galaxy.hide-canvas .star-bg,
+#galaxy.hide-canvas .orbit-layer {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.connection-path {
+    fill: none;
+    stroke: var(--line-color);
+    stroke-width: 1.5;
+    transition: d 0.5s ease;
+}

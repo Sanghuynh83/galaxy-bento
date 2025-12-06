@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Atlas: Pyramid View</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layouts.css">
+</head>
+
+<body>
+
+    <!-- MAIN VIEWPORT -->
+    <div id="viewport">
+        <div id="galaxy">
+            <div class="star-bg"></div>
+            <svg class="orbit-layer" id="lines-layer"></svg>
+            <div id="nodes-layer"></div>
+        </div>
+    </div>
+
+    <!-- UI LAYER -->
+    <div id="theme-btn" class="theme-btn"><i class="fas fa-moon"></i></div>
+
+    <!-- DETAILS MODAL -->
+    <!-- Modal Layer (Dynamic) -->
+    <div id="modal-layer" class="fixed inset-0 pointer-events-none z-50 overflow-hidden">
+        <!-- Modals will be spawned here -->
+    </div>
+
+    <!-- Close All Button (Floating) -->
+    <button id="close-all-btn"
+        class="fixed bottom-8 right-8 z-50 bg-red-500/90 hover:bg-red-600 text-white px-6 py-3 rounded-full shadow-2xl font-bold uppercase tracking-wider hidden transition transform hover:scale-105 backdrop-blur-md">
+        <i class="fas fa-times-circle mr-2"></i> Close All
+    </button>
+
+    <script type="module" src="js/pyramid-main.js"></script>
+</body>
+
+</html>

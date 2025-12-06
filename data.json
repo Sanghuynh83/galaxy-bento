@@ -1,0 +1,8013 @@
+[
+  {
+    "id": "ab-testing",
+    "parent": "email-marketing",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "A/B Testing",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về A/B Testing trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "hypothesis",
+      "control-group",
+      "variant"
+    ],
+    "satellites": [
+      "statistical-significance",
+      "sample-size"
+    ],
+    "crosslinks": [
+      "conversion-rate-optimization",
+      "data-analysis",
+      "ux-design"
+    ],
+    "description": ""
+  },
+  {
+    "id": "abstract-mark",
+    "parent": "logomark",
+    "paths": {
+      "marketing": 6,
+      "design": 5,
+      "branding": 5
+    },
+    "type": "Element",
+    "cluster": "Customer & Brand",
+    "title": "Abstract Mark",
+    "subtitle": "Geometric",
+    "icon": "draw-polygon",
+    "hexColor": "#F43F5E",
+    "bentoSize": "Small",
+    "summary": "Logo dạng hình học trừu tượng (ví dụ: Nike Swoosh).",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.8",
+    "tags": [
+      "Design",
+      "Abstract"
+    ],
+    "landmarks": [
+      "geometric-logo",
+      "minimalist-icon",
+      "organic-shape"
+    ],
+    "satellites": [
+      "pictorial-mark"
+    ],
+    "crosslinks": [
+      "minimalism"
+    ],
+    "description": ""
+  },
+  {
+    "id": "advertising",
+    "parent": "chieu-thi",
+    "paths": {
+      "marketing": 3
+    },
+    "type": "Outpost",
+    "cluster": "Promotion",
+    "title": "Quảng cáo (Advertising)",
+    "subtitle": "Paid",
+    "icon": "ad",
+    "hexColor": "#3B82F6",
+    "bentoSize": "Medium",
+    "summary": "Truyền thông trả phí qua các phương tiện đại chúng.",
+    "pGroup": null,
+    "sortingContext": "PROMO",
+    "bias": {},
+    "MKT": "0.9",
+    "tags": [
+      "Promotion",
+      "Media"
+    ],
+    "landmarks": [
+      "digital-advertising",
+      "traditional-advertising",
+      "programmatic-ads"
+    ],
+    "satellites": [
+      "tv-ads",
+      "radio-ads",
+      "print-ads",
+      "billboard"
+    ],
+    "crosslinks": [
+      "digital-marketing",
+      "brand-awareness"
+    ],
+    "description": "TVC, Print Ads, OOH, Digital Ads.\nMục tiêu: Thông báo, Thuyết phục, Nhắc nhở."
+  },
+  {
+    "id": "apple-icon",
+    "parent": "pictorial-mark",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Apple Icon",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Apple Icon trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "simplicity",
+      "memorability"
+    ],
+    "satellites": [
+      "golden-ratio",
+      "evolution"
+    ],
+    "crosslinks": [
+      "logo-design",
+      "brand-identity",
+      "minimalism"
+    ],
+    "description": ""
+  },
+  {
+    "id": "attitudinal-loyalty",
+    "parent": "brand-loyalty",
+    "paths": {
+      "branding": 3,
+      "customer": 3
+    },
+    "type": "Concept",
+    "cluster": "Customer & Brand",
+    "title": "Trung thành Thái độ (Attitudinal Loyalty)",
+    "subtitle": "Emotional Bond",
+    "icon": "heart-circle-check",
+    "hexColor": "#E11D48",
+    "bentoSize": "Small",
+    "summary": "Khách hàng có cảm xúc tích cực và cam kết sâu sắc với thương hiệu.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.7",
+    "tags": [
+      "Loyalty",
+      "Emotion"
+    ],
+    "landmarks": [
+      "behavioral-loyalty",
+      "brand-advocacy"
+    ],
+    "satellites": [
+      "trust",
+      "commitment"
+    ],
+    "crosslinks": [
+      "brand-love",
+      "emotional-branding"
+    ],
+    "description": "Trung thành thái độ, tình yêu thương hiệu, cam kết cảm xúc."
+  },
+  {
+    "id": "behavioral-loyalty",
+    "parent": "brand-loyalty",
+    "paths": {
+      "branding": 3,
+      "customer": 3
+    },
+    "type": "Concept",
+    "cluster": "Customer & Brand",
+    "title": "Trung thành Hành vi (Behavioral Loyalty)",
+    "subtitle": "Repeat Purchase",
+    "icon": "shopping-cart",
+    "hexColor": "#F43F5E",
+    "bentoSize": "Small",
+    "summary": "Khách hàng mua lại do thói quen hoặc tiện lợi, chưa chắc do yêu thích.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.7",
+    "tags": [
+      "Loyalty",
+      "Behavior"
+    ],
+    "landmarks": [
+      "attitudinal-loyalty",
+      "repeat-purchase"
+    ],
+    "satellites": [
+      "frequency",
+      "monetary"
+    ],
+    "crosslinks": [
+      "rfm-analysis",
+      "habit"
+    ],
+    "description": "Trung thành hành vi, mua lặp lại, thói quen tiêu dùng."
+  },
+  {
+    "id": "behavioral",
+    "parent": "market-segmentation",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Behavioral",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Behavioral trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "classical-conditioning",
+      "operant-conditioning",
+      "observational-learning"
+    ],
+    "satellites": [
+      "habit-formation",
+      "nudging"
+    ],
+    "crosslinks": [
+      "psychology",
+      "consumer-behavior",
+      "gamification"
+    ],
+    "description": ""
+  },
+  {
+    "id": "behaviors",
+    "parent": "persona",
+    "paths": {
+      "marketing": 4,
+      "customer": 2
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "Hành vi (Behaviors)",
+    "subtitle": "Act",
+    "icon": "walking",
+    "hexColor": "#10B981",
+    "bentoSize": "Small",
+    "summary": "Cách khách hàng tương tác với sản phẩm và thương hiệu.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Persona",
+      "Behavior"
+    ],
+    "landmarks": [
+      "purchase-behavior",
+      "usage-behavior",
+      "loyalty-behavior"
+    ],
+    "satellites": [
+      "impulse-buying",
+      "variety-seeking"
+    ],
+    "crosslinks": [
+      "segmentation",
+      "persona",
+      "customer-journey",
+      "habit"
+    ],
+    "description": "Thói quen mua sắm, mức độ sử dụng, lòng trung thành."
+  },
+  {
+    "id": "blog-post",
+    "parent": "content-marketing",
+    "paths": {
+      "marketing": 6,
+      "digital": 4
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Blog Post",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Blog Post trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "headline",
+      "introduction",
+      "body"
+    ],
+    "satellites": [
+      "cta",
+      "internal-links"
+    ],
+    "crosslinks": [
+      "content-marketing",
+      "seo",
+      "storytelling"
+    ],
+    "description": ""
+  },
+  {
+    "id": "blog",
+    "parent": "content-marketing",
+    "paths": {
+      "marketing": 4,
+      "digital": 3
+    },
+    "type": "Asteroid",
+    "cluster": "Content",
+    "title": "Blog",
+    "subtitle": "Article",
+    "icon": "pen-nib",
+    "hexColor": "#F59E0B",
+    "bentoSize": "Small",
+    "summary": "Bài viết chia sẻ kiến thức trên website.",
+    "pGroup": null,
+    "sortingContext": "CONTENT",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Content",
+      "SEO"
+    ],
+    "landmarks": [
+      "long-form",
+      "how-to",
+      "listicle"
+    ],
+    "satellites": [
+      "seo",
+      "traffic"
+    ],
+    "crosslinks": [
+      "content-marketing",
+      "thought-leadership",
+      "lead-magnet"
+    ],
+    "description": "Long-form content."
+  },
+  {
+    "id": "brand-advocacy",
+    "parent": "brand-loyalty",
+    "paths": {
+      "branding": 3,
+      "customer": 3
+    },
+    "type": "Concept",
+    "cluster": "Customer & Brand",
+    "title": "Ủng hộ Thương hiệu (Brand Advocacy)",
+    "subtitle": "Word of Mouth",
+    "icon": "bullhorn",
+    "hexColor": "#BE123C",
+    "bentoSize": "Small",
+    "summary": "Khách hàng chủ động giới thiệu và bảo vệ thương hiệu.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.7",
+    "tags": [
+      "Loyalty",
+      "Advocacy"
+    ],
+    "landmarks": [
+      "attitudinal-loyalty",
+      "nps"
+    ],
+    "satellites": [
+      "referral",
+      "ugc"
+    ],
+    "crosslinks": [
+      "viral-marketing",
+      "community"
+    ],
+    "description": "Ủng hộ thương hiệu, truyền miệng, giới thiệu, đại sứ thương hiệu."
+  },
+  {
+    "id": "brand-archetypes",
+    "parent": "positioning",
+    "paths": {
+      "marketing": 4
+    },
+    "type": "Asteroid",
+    "cluster": "Strategy Core",
+    "title": "Hình mẫu Thương hiệu (Archetypes)",
+    "subtitle": "Archetype",
+    "icon": "mask",
+    "hexColor": "#8B5CF6",
+    "bentoSize": "Small",
+    "summary": "12 hình mẫu tính cách phổ biến giúp nhân cách hóa thương hiệu.",
+    "pGroup": null,
+    "sortingContext": "STRAT",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Strategy",
+      "Brand"
+    ],
+    "landmarks": [
+      "the-hero",
+      "the-sage",
+      "the-caregiver"
+    ],
+    "satellites": [
+      "storytelling",
+      "character"
+    ],
+    "crosslinks": [
+      "brand-personality",
+      "psychology",
+      "storytelling"
+    ],
+    "description": "Hero, Outlaw, Magician, Lover, etc."
+  },
+  {
+    "id": "brand-association",
+    "parent": "brand-equity",
+    "paths": {
+      "marketing": 4,
+      "branding": 3
+    },
+    "type": "Asteroid",
+    "cluster": "Brand",
+    "title": "Liên tưởng Thương hiệu",
+    "subtitle": "Association",
+    "icon": "link",
+    "hexColor": "#F43F5E",
+    "bentoSize": "Small",
+    "summary": "Bất cứ điều gì kết nối với thương hiệu trong trí nhớ khách hàng.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Brand",
+      "Psychology"
+    ],
+    "landmarks": [
+      "attributes",
+      "benefits",
+      "attitudes"
+    ],
+    "satellites": [
+      "celebrity-endorsement",
+      "sponsorship"
+    ],
+    "crosslinks": [
+      "brand-personality",
+      "positioning",
+      "brand-image"
+    ],
+    "description": "Thuộc tính, lợi ích, người nổi tiếng, lối sống."
+  },
+  {
+    "id": "brand-awareness",
+    "parent": "brand-equity",
+    "paths": {
+      "marketing": 4,
+      "branding": 3
+    },
+    "type": "Metric",
+    "cluster": "Customer & Brand",
+    "title": "Brand Awareness",
+    "subtitle": "Recall",
+    "icon": "eye",
+    "hexColor": "#F43F5E",
+    "bentoSize": "Small",
+    "summary": "Mức độ nhận biết và ghi nhớ thương hiệu của khách hàng.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.9",
+    "tags": [
+      "Metric",
+      "Awareness"
+    ],
+    "landmarks": [
+      "top-of-mind",
+      "aided-recall"
+    ],
+    "satellites": [
+      "reach"
+    ],
+    "crosslinks": [
+      "advertising"
+    ],
+    "description": ""
+  },
+  {
+    "id": "brand-equity",
+    "parent": "brand",
+    "paths": {
+      "marketing": 3,
+      "branding": 2
+    },
+    "type": "Outpost",
+    "cluster": "Customer & Brand",
+    "title": "Brand Equity",
+    "subtitle": "Value",
+    "icon": "gem",
+    "hexColor": "#F43F5E",
+    "bentoSize": "Small",
+    "summary": "Giá trị tài sản thương hiệu và sức mạnh trong tâm trí khách hàng.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.95",
+    "tags": [
+      "Equity",
+      "Value"
+    ],
+    "landmarks": [
+      "brand-awareness",
+      "perceived-quality",
+      "brand-loyalty",
+      "brand-association"
+    ],
+    "satellites": [
+      "market-share",
+      "price-premium"
+    ],
+    "crosslinks": [
+      "brand-loyalty",
+      "brand-association",
+      "customer-ltv",
+      "financial-value",
+      "brand-identity"
+    ],
+    "description": "```"
+  },
+  {
+    "id": "brand-identity",
+    "parent": "brand",
+    "paths": {
+      "marketing": 3,
+      "branding": 2
+    },
+    "type": "Outpost",
+    "cluster": "Customer & Brand",
+    "title": "Brand Identity",
+    "subtitle": "Visual & Verbal",
+    "icon": "id-card",
+    "hexColor": "#F43F5E",
+    "bentoSize": "Small",
+    "summary": "Hệ thống nhận diện thương hiệu (Logo, Color, Tone of Voice).",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.9",
+    "tags": [
+      "Identity",
+      "Design"
+    ],
+    "landmarks": [
+      "logo",
+      "color-palette",
+      "typography",
+      "voice",
+      "visuals"
+    ],
+    "satellites": [
+      "brand-book",
+      "touchpoints"
+    ],
+    "crosslinks": [
+      "brand-personality",
+      "tone-of-voice",
+      "design",
+      "brand-guidelines"
+    ],
+    "description": "```"
+  },
+  {
+    "id": "brand-loyalty",
+    "parent": "brand",
+    "paths": {
+      "marketing": 3,
+      "branding": 2
+    },
+    "type": "Outpost",
+    "cluster": "Customer & Brand",
+    "title": "Brand Loyalty",
+    "subtitle": "Retention",
+    "icon": "heart",
+    "hexColor": "#F43F5E",
+    "bentoSize": "Small",
+    "summary": "Lòng trung thành của khách hàng đối với thương hiệu.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.85",
+    "tags": [
+      "Loyalty",
+      "Retention"
+    ],
+    "landmarks": [
+      "behavioral-loyalty",
+      "attitudinal-loyalty",
+      "repeat-purchase",
+      "advocacy",
+      "engagement"
+    ],
+    "satellites": [
+      "customer-lifetime-value",
+      "churn-rate",
+      "brand-ambassador"
+    ],
+    "crosslinks": [
+      "retention",
+      "advocacy",
+      "nps",
+      "community",
+      "referral-program"
+    ],
+    "description": "```"
+  },
+  {
+    "id": "brand-narrative",
+    "parent": "storytelling",
+    "paths": {
+      "branding": 3,
+      "creative": 3
+    },
+    "type": "Concept",
+    "cluster": "Customer & Brand",
+    "title": "Cốt truyện Thương hiệu (Brand Narrative)",
+    "subtitle": "The Big Story",
+    "icon": "scroll",
+    "hexColor": "#B45309",
+    "bentoSize": "Small",
+    "summary": "Câu chuyện tổng thể xuyên suốt mọi điểm chạm thương hiệu.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.7",
+    "tags": [
+      "Storytelling",
+      "Strategy"
+    ],
+    "landmarks": [
+      "heros-journey",
+      "brand-voice"
+    ],
+    "satellites": [
+      "theme",
+      "plot"
+    ],
+    "crosslinks": [
+      "brand-identity",
+      "content-strategy"
+    ],
+    "description": "Cốt truyện thương hiệu, narrative, câu chuyện lớn."
+  },
+  {
+    "id": "brand-personality",
+    "parent": "brand-voice",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Brand Personality",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Brand Personality trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "sincerity",
+      "excitement",
+      "competence"
+    ],
+    "satellites": [
+      "sophistication",
+      "ruggedness"
+    ],
+    "crosslinks": [
+      "brand-archetypes",
+      "brand-voice",
+      "emotional-branding"
+    ],
+    "description": ""
+  },
+  {
+    "id": "brand-promise",
+    "parent": "positioning",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Brand Promise",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Brand Promise trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "guarantee",
+      "commitment",
+      "value"
+    ],
+    "satellites": [
+      "consistency",
+      "trust"
+    ],
+    "crosslinks": [
+      "value-proposition",
+      "brand-identity",
+      "cx"
+    ],
+    "description": ""
+  },
+  {
+    "id": "visuals",
+    "parent": "brand-identity",
+    "paths": {
+      "marketing": 4,
+      "branding": 3
+    },
+    "type": "Asteroid",
+    "cluster": "Brand",
+    "title": "Hình ảnh (Visuals)",
+    "subtitle": "Imagery",
+    "icon": "image",
+    "hexColor": "#F43F5E",
+    "bentoSize": "Small",
+    "summary": "Phong cách hình ảnh, nhiếp ảnh, minh họa.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Brand",
+      "Design"
+    ],
+    "landmarks": [
+      "logo",
+      "typography",
+      "color-palette"
+    ],
+    "satellites": [
+      "photography-style",
+      "iconography"
+    ],
+    "crosslinks": [
+      "brand-identity",
+      "design-system",
+      "consistency"
+    ],
+    "description": "Moodboard, phong cách chụp ảnh.\n```"
+  },
+  {
+    "id": "voice",
+    "parent": "brand-identity",
+    "paths": {
+      "marketing": 4,
+      "branding": 3
+    },
+    "type": "Asteroid",
+    "cluster": "Brand",
+    "title": "Giọng điệu (Voice)",
+    "subtitle": "Tone",
+    "icon": "microphone",
+    "hexColor": "#F43F5E",
+    "bentoSize": "Small",
+    "summary": "Cách thương hiệu giao tiếp với khách hàng.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Brand",
+      "Content"
+    ],
+    "landmarks": [
+      "tone",
+      "style",
+      "vocabulary"
+    ],
+    "satellites": [
+      "guidelines",
+      "consistency"
+    ],
+    "crosslinks": [
+      "brand-personality",
+      "content-marketing",
+      "copywriting (style)"
+    ],
+    "description": "Hài hước, Nghiêm túc, Thân thiện, Chuyên gia.\n```"
+  },
+  {
+    "id": "crm",
+    "parent": "behavior",
+    "paths": {
+      "marketing": 3,
+      "business": 2,
+      "tech": 3,
+      "branding": 2
+    },
+    "type": "Outpost",
+    "cluster": "Customer & Brand",
+    "title": "CRM",
+    "subtitle": "Relationship",
+    "icon": "database",
+    "hexColor": "#10B981",
+    "bentoSize": "Small",
+    "summary": "Quản trị quan hệ khách hàng & Giá trị trọn đời (LTV).",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "CB": "0.8",
+    "MKT": "0.75",
+    "TECH": "0.8",
+    "tags": [
+      "CRM",
+      "Data",
+      "Retention",
+      "LTV"
+    ],
+    "landmarks": [
+      "customer-data-platform",
+      "lead-management",
+      "sales-pipeline",
+      "customer-data",
+      "loyalty-program"
+    ],
+    "satellites": [
+      "automation",
+      "segmentation"
+    ],
+    "crosslinks": [
+      "sales",
+      "it",
+      "customer-support"
+    ],
+    "description": ""
+  },
+  {
+    "id": "csat-score",
+    "parent": "customer-satisfaction",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "CSAT Score",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về CSAT Score trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "survey-design",
+      "rating-scale"
+    ],
+    "satellites": [
+      "benchmarking",
+      "feedback-loop"
+    ],
+    "crosslinks": [
+      "customer-satisfaction",
+      "nps",
+      "cx"
+    ],
+    "description": ""
+  },
+  {
+    "id": "case-studies",
+    "parent": "content-marketing",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Case Studies",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Case Studies trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "problem",
+      "solution",
+      "results"
+    ],
+    "satellites": [
+      "testimonials",
+      "data-proof"
+    ],
+    "crosslinks": [
+      "social-proof",
+      "b2b-marketing",
+      "trust"
+    ],
+    "description": ""
+  },
+  {
+    "id": "stp",
+    "parent": "quan-tri",
+    "paths": {
+      "marketing": 2,
+      "business": 3
+    },
+    "type": "book",
+    "cluster": "Strategy Core",
+    "title": "Chiến lược STP",
+    "subtitle": "S-T-P Strategy",
+    "icon": "fingerprint",
+    "hexColor": "#F43F5E",
+    "bentoSize": "Wide",
+    "summary": "Phân khúc thị trường, Lựa chọn mục tiêu, Định vị thương hiệu.",
+    "pGroup": 1,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "MKT": "0.9",
+    "BIZ": "0.7",
+    "tags": [
+      "Segmentation",
+      "Targeting",
+      "Positioning",
+      "Strategy"
+    ],
+    "landmarks": [
+      "segmentation",
+      "targeting",
+      "positioning"
+    ],
+    "satellites": [
+      "persona",
+      "insight"
+    ],
+    "crosslinks": [
+      "product-development",
+      "sales-strategy"
+    ],
+    "resources": [
+      "name: \"Sách: Positioning (Al Ries)\""
+    ],
+    "concepts": [
+      "Customer Persona",
+      "USP",
+      "Brand Archetypes"
+    ],
+    "description": "Xác định rõ chúng ta bán cho ai (Target Audience) và chúng ta là ai trong tâm trí họ (Positioning)."
+  },
+  {
+    "id": "promo",
+    "parent": "mix",
+    "paths": {
+      "marketing": 3,
+      "business": 3
+    },
+    "type": "Outpost",
+    "cluster": "The 4Ps Detail",
+    "title": "Chiêu thị (Promotion)",
+    "subtitle": "Communication",
+    "icon": "bullhorn",
+    "hexColor": "#F43F5E",
+    "bentoSize": "Small",
+    "summary": "Quảng cáo, Khuyến mãi, PR.",
+    "pGroup": null,
+    "sortingContext": "4PS",
+    "bias": {},
+    "4PS": "0.7",
+    "MKT": "0.85",
+    "tags": [
+      "Promotion",
+      "Ads",
+      "PR",
+      "Communication"
+    ],
+    "landmarks": [
+      "pr",
+      "advertising",
+      "sales-promotion",
+      "public-relations"
+    ],
+    "satellites": [
+      "personal-selling",
+      "direct-marketing"
+    ],
+    "crosslinks": [
+      "media",
+      "creative"
+    ],
+    "resources": [],
+    "concepts": [
+      "IMC",
+      "AIDA"
+    ],
+    "description": "Truyền thông giá trị sản phẩm tới khách hàng."
+  },
+  {
+    "id": "color-palette",
+    "parent": "brand-identity",
+    "paths": {
+      "marketing": 4,
+      "branding": 4
+    },
+    "type": "Asteroid",
+    "cluster": "Brand",
+    "title": "Bảng màu (Color Palette)",
+    "subtitle": "Color",
+    "icon": "palette",
+    "hexColor": "#F43F5E",
+    "bentoSize": "Small",
+    "summary": "Hệ thống màu sắc đại diện cho thương hiệu.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Brand",
+      "Design"
+    ],
+    "landmarks": [
+      "primary-colors",
+      "secondary-colors",
+      "neutrals"
+    ],
+    "satellites": [
+      "gradients",
+      "accessibility"
+    ],
+    "crosslinks": [
+      "brand-visuals",
+      "color-psychology",
+      "ui-design",
+      "design"
+    ],
+    "description": "Màu chính, màu phụ, màu nhấn."
+  },
+  {
+    "id": "color-psychology",
+    "parent": "color-palette",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Color Psychology",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Color Psychology trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "warm-colors",
+      "cool-colors"
+    ],
+    "satellites": [
+      "cultural-meaning",
+      "emotional-response"
+    ],
+    "crosslinks": [
+      "branding",
+      "neuromarketing",
+      "conversion"
+    ],
+    "description": ""
+  },
+  {
+    "id": "company-newsletter",
+    "parent": "internal-comms",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Company Newsletter",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Company Newsletter trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "editorial-calendar",
+      "segmentation"
+    ],
+    "satellites": [
+      "subscribers",
+      "engagement-metrics"
+    ],
+    "crosslinks": [
+      "email-marketing",
+      "internal-comms",
+      "culture"
+    ],
+    "description": ""
+  },
+  {
+    "id": "competitive-advantage",
+    "parent": "positioning",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Competitive Advantage",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Competitive Advantage trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "cost-leadership",
+      "differentiation",
+      "focus"
+    ],
+    "satellites": [
+      "barriers-to-entry",
+      "sustainability"
+    ],
+    "crosslinks": [
+      "strategy",
+      "value-proposition",
+      "swot"
+    ],
+    "description": ""
+  },
+  {
+    "id": "conflict-resolution",
+    "parent": "storytelling",
+    "paths": {
+      "branding": 3,
+      "creative": 3
+    },
+    "type": "Concept",
+    "cluster": "Customer & Brand",
+    "title": "Xung đột & Giải quyết (Conflict & Resolution)",
+    "subtitle": "Drama",
+    "icon": "bolt",
+    "hexColor": "#92400E",
+    "bentoSize": "Small",
+    "summary": "Tạo kịch tính bằng cách nêu vấn đề và giải pháp của thương hiệu.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.7",
+    "tags": [
+      "Storytelling",
+      "Tactic"
+    ],
+    "landmarks": [
+      "heros-journey",
+      "brand-narrative"
+    ],
+    "satellites": [
+      "tension",
+      "climax"
+    ],
+    "crosslinks": [
+      "pain-points",
+      "solution-selling"
+    ],
+    "description": "Xung đột, giải quyết, kịch tính, tension, resolution."
+  },
+  {
+    "id": "tension",
+    "parent": "insight",
+    "paths": {
+      "marketing": 4,
+      "customer": 2
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "Mâu thuẫn (Tension)",
+    "subtitle": "Conflict",
+    "icon": "bolt",
+    "hexColor": "#F59E0B",
+    "bentoSize": "Small",
+    "summary": "Sự xung đột giữa mong muốn và thực tế ngăn cản khách hàng đạt mục tiêu.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Insight",
+      "Conflict"
+    ],
+    "landmarks": [
+      "conflict",
+      "dilemma"
+    ],
+    "satellites": [
+      "anxiety",
+      "trade-off"
+    ],
+    "crosslinks": [
+      "pain-points",
+      "barrier",
+      "insight",
+      "problem-solving",
+      "emotional-marketing"
+    ],
+    "description": "\"But...\""
+  },
+  {
+    "id": "truth",
+    "parent": "insight",
+    "paths": {
+      "marketing": 4,
+      "customer": 2
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "Sự thật ngầm hiểu (Truth)",
+    "subtitle": "Truth",
+    "icon": "lightbulb",
+    "hexColor": "#F59E0B",
+    "bentoSize": "Small",
+    "summary": "Một sự thật về khách hàng mà họ chưa nói ra hoặc chưa nhận ra.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Insight",
+      "Psychology"
+    ],
+    "landmarks": [
+      "universal-truth",
+      "cultural-truth"
+    ],
+    "satellites": [
+      "hidden-needs",
+      "beliefs"
+    ],
+    "crosslinks": [
+      "insight",
+      "data-analysis",
+      "psychology"
+    ],
+    "description": "\"I want...\""
+  },
+  {
+    "id": "content",
+    "parent": "digital",
+    "paths": {
+      "marketing": 3,
+      "creative": 2,
+      "digital": 2
+    },
+    "type": "website",
+    "cluster": "Digital Tactics",
+    "title": "Content Marketing",
+    "subtitle": "Value Creation",
+    "icon": "pen-nib",
+    "hexColor": "#E879F9",
+    "bentoSize": "Wide",
+    "summary": "Chiến lược nội dung thu hút khách hàng.",
+    "pGroup": null,
+    "sortingContext": "DIG",
+    "bias": {},
+    "DIG": "0.9",
+    "MKT": "0.8",
+    "tags": [
+      "Content",
+      "Inbound",
+      "Storytelling",
+      "Creative"
+    ],
+    "landmarks": [
+      "blog",
+      "video",
+      "infographic",
+      "social-media-content"
+    ],
+    "satellites": [
+      "content-calendar",
+      "content-strategy",
+      "distribution"
+    ],
+    "crosslinks": [
+      "seo",
+      "social-media",
+      "brand-storytelling"
+    ],
+    "resources": [
+      "name: \"Sách: Epic Content Marketing\""
+    ],
+    "concepts": [
+      "Storytelling",
+      "TOFU-MOFU-BOFU"
+    ],
+    "description": "Content is King. Chuyển đổi từ 'Push' sang 'Pull'."
+  },
+  {
+    "id": "contrast",
+    "parent": "visual-hierarchy",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Contrast",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Contrast trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "color-contrast",
+      "size-contrast",
+      "shape-contrast"
+    ],
+    "satellites": [
+      "readability",
+      "emphasis"
+    ],
+    "crosslinks": [
+      "visual-hierarchy",
+      "accessibility",
+      "attention"
+    ],
+    "description": ""
+  },
+  {
+    "id": "convenience",
+    "parent": "phan-loai-hang-hoa",
+    "paths": {
+      "marketing": 3
+    },
+    "type": "Outpost",
+    "cluster": "Product",
+    "title": "Hàng Tiện lợi (Convenience)",
+    "subtitle": "FMCG",
+    "icon": "shopping-basket",
+    "hexColor": "#10B981",
+    "bentoSize": "Small",
+    "summary": "Hàng hóa mua thường xuyên, ít đắn đo.",
+    "pGroup": null,
+    "sortingContext": "PROD",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Product",
+      "FMCG"
+    ],
+    "landmarks": [
+      "staples",
+      "impulse",
+      "emergency"
+    ],
+    "satellites": [
+      "availability",
+      "low-involvement"
+    ],
+    "crosslinks": [
+      "distribution",
+      "fmcg",
+      "packaging"
+    ],
+    "description": "Ví dụ: Kem đánh răng, xà phòng, báo chí.\nChiến lược: Phân phối rộng khắp, giá thấp."
+  },
+  {
+    "id": "copywriting-style",
+    "parent": "brand-voice",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Copywriting Style",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Copywriting Style trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "persuasive",
+      "informative",
+      "storytelling"
+    ],
+    "satellites": [
+      "clarity",
+      "conciseness"
+    ],
+    "crosslinks": [
+      "brand-voice",
+      "conversion",
+      "psychology"
+    ],
+    "description": ""
+  },
+  {
+    "id": "core-values",
+    "parent": "corporate-culture",
+    "paths": {
+      "branding": 3,
+      "business": 3
+    },
+    "type": "Concept",
+    "cluster": "Customer & Brand",
+    "title": "Giá trị Cốt lõi (Core Values)",
+    "subtitle": "Guiding Principles",
+    "icon": "compass",
+    "hexColor": "#10B981",
+    "bentoSize": "Small",
+    "summary": "Nguyên tắc hướng dẫn hành động và quyết định của doanh nghiệp.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.7",
+    "tags": [
+      "Culture",
+      "Internal"
+    ],
+    "landmarks": [
+      "mission",
+      "vision"
+    ],
+    "satellites": [
+      "integrity",
+      "accountability"
+    ],
+    "crosslinks": [
+      "brand-identity",
+      "leadership"
+    ],
+    "description": "Giá trị cốt lõi, nguyên tắc, kim chỉ nam, core values."
+  },
+  {
+    "id": "corporate-culture",
+    "parent": "brand",
+    "paths": {
+      "marketing": 3,
+      "business": 2,
+      "branding": 2
+    },
+    "type": "Outpost",
+    "cluster": "Customer & Brand",
+    "title": "Corporate Culture",
+    "subtitle": "Internal Brand",
+    "icon": "users",
+    "hexColor": "#10B981",
+    "bentoSize": "Small",
+    "summary": "Văn hóa doanh nghiệp và giá trị cốt lõi.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.7",
+    "tags": [
+      "Culture",
+      "HR"
+    ],
+    "landmarks": [
+      "core-values",
+      "employee-engagement",
+      "internal-comms"
+    ],
+    "satellites": [
+      "brand-identity",
+      "hr"
+    ],
+    "crosslinks": [
+      "management"
+    ],
+    "description": ""
+  },
+  {
+    "id": "crisis-management",
+    "parent": "pr",
+    "paths": {
+      "marketing": 4,
+      "management": 3,
+      "business": 3
+    },
+    "type": "Method",
+    "cluster": "The 4Ps Detail",
+    "title": "Crisis Management",
+    "subtitle": "Response",
+    "icon": "shield-alt",
+    "hexColor": "#6366F1",
+    "bentoSize": "Small",
+    "summary": "Quy trình xử lý khủng hoảng truyền thông.",
+    "pGroup": null,
+    "sortingContext": "4PS",
+    "bias": {},
+    "4PS": "0.8",
+    "tags": [
+      "PR",
+      "Risk"
+    ],
+    "landmarks": [
+      "risk-assessment",
+      "response-plan"
+    ],
+    "satellites": [
+      "press-release"
+    ],
+    "crosslinks": [
+      "legal"
+    ],
+    "description": ""
+  },
+  {
+    "id": "culture",
+    "parent": "behavior",
+    "paths": {
+      "marketing": 3,
+      "branding": 2,
+      "business": 2
+    },
+    "type": "Outpost",
+    "cluster": "Customer & Brand",
+    "title": "Văn hóa (Culture)",
+    "subtitle": "Social",
+    "icon": "globe",
+    "hexColor": "#10B981",
+    "bentoSize": "Small",
+    "summary": "Ảnh hưởng của văn hóa và xã hội đến hành vi tiêu dùng.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Culture",
+      "Social",
+      "Trends"
+    ],
+    "landmarks": [
+      "subculture",
+      "social-class",
+      "reference-groups",
+      "values",
+      "norms",
+      "rituals"
+    ],
+    "satellites": [
+      "symbols",
+      "language"
+    ],
+    "crosslinks": [
+      "demographic",
+      "social-media",
+      "insight",
+      "glocalization"
+    ],
+    "description": "Văn hóa, Nhánh văn hóa, Giai tầng xã hội."
+  },
+  {
+    "id": "customer-data-platform",
+    "parent": "crm",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Customer Data Platform",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Customer Data Platform trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "data-integration",
+      "identity-resolution"
+    ],
+    "satellites": [
+      "single-customer-view",
+      "activation"
+    ],
+    "crosslinks": [
+      "martech",
+      "crm",
+      "personalization"
+    ],
+    "description": ""
+  },
+  {
+    "id": "customer-data",
+    "parent": "crm",
+    "paths": {
+      "marketing": 4,
+      "branding": 3
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "Dữ liệu Khách hàng",
+    "subtitle": "Data",
+    "icon": "database",
+    "hexColor": "#10B981",
+    "bentoSize": "Small",
+    "summary": "Thông tin thu thập được về khách hàng.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Data",
+      "CRM"
+    ],
+    "landmarks": [
+      "demographics",
+      "behavioral-data",
+      "transactional-data"
+    ],
+    "satellites": [
+      "privacy",
+      "segmentation"
+    ],
+    "crosslinks": [
+      "cdp",
+      "personalization",
+      "analytics"
+    ],
+    "description": "Zero-party, First-party, Third-party data."
+  },
+  {
+    "id": "customer-feedback",
+    "parent": "customer-satisfaction",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Customer Feedback",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Customer Feedback trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "reviews",
+      "complaints",
+      "suggestions"
+    ],
+    "satellites": [
+      "social-listening",
+      "support-tickets"
+    ],
+    "crosslinks": [
+      "cx",
+      "product-improvement",
+      "reputation-management"
+    ],
+    "description": ""
+  },
+  {
+    "id": "customer-journey",
+    "parent": "marketing-strategy",
+    "paths": {
+      "marketing": 3
+    },
+    "type": "Outpost",
+    "cluster": "Strategy Core",
+    "title": "Hành trình Khách hàng",
+    "subtitle": "Journey",
+    "icon": "map-signs",
+    "hexColor": "#F59E0B",
+    "bentoSize": "Medium",
+    "summary": "Các điểm chạm và trải nghiệm của khách hàng với thương hiệu từ lúc chưa biết đến khi trung thành.",
+    "pGroup": null,
+    "sortingContext": "STRAT",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Strategy",
+      "Process"
+    ],
+    "landmarks": [
+      "awareness",
+      "consideration",
+      "decision",
+      "retention",
+      "advocacy"
+    ],
+    "satellites": [
+      "touchpoints",
+      "moments-of-truth"
+    ],
+    "crosslinks": [
+      "decision-process",
+      "funnel",
+      "experience"
+    ],
+    "description": "Bản đồ hành trình khách hàng (CJM)."
+  },
+  {
+    "id": "customer-obsession",
+    "parent": "core-values",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Customer Obsession",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Customer Obsession trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "customer-centricity",
+      "empathy"
+    ],
+    "satellites": [
+      "amazon-model",
+      "long-term-value"
+    ],
+    "crosslinks": [
+      "culture",
+      "cx",
+      "innovation"
+    ],
+    "description": ""
+  },
+  {
+    "id": "decision-process",
+    "parent": "behavior",
+    "paths": {
+      "marketing": 3,
+      "branding": 2
+    },
+    "type": "Outpost",
+    "cluster": "Customer & Brand",
+    "title": "Quy trình Quyết định",
+    "subtitle": "Process",
+    "icon": "cogs",
+    "hexColor": "#F59E0B",
+    "bentoSize": "Medium",
+    "summary": "5 bước trong quy trình ra quyết định mua hàng của người tiêu dùng.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Process",
+      "Decision",
+      "Journey"
+    ],
+    "landmarks": [
+      "problem-recognition",
+      "information-search",
+      "evaluation",
+      "purchase-decision",
+      "post-purchase",
+      "involvement"
+    ],
+    "satellites": [
+      "time-pressure",
+      "perceived-risk"
+    ],
+    "crosslinks": [
+      "customer-journey",
+      "motivation",
+      "touchpoints"
+    ],
+    "description": "1. Nhận biết nhu cầu\n2. Tìm kiếm thông tin\n3. Đánh giá phương án\n4. Quyết định mua\n5. Hành vi sau mua"
+  },
+  {
+    "id": "demographics",
+    "parent": "persona",
+    "paths": {
+      "marketing": 4,
+      "customer": 2
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "Nhân khẩu học",
+    "subtitle": "Demo",
+    "icon": "id-card",
+    "hexColor": "#10B981",
+    "bentoSize": "Small",
+    "summary": "Đặc điểm thống kê của nhóm khách hàng.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Persona",
+      "Data"
+    ],
+    "landmarks": [
+      "age",
+      "gender",
+      "income"
+    ],
+    "satellites": [
+      "education",
+      "occupation"
+    ],
+    "crosslinks": [
+      "segmentation",
+      "customer-data",
+      "persona"
+    ],
+    "description": "Tuổi, Giới tính, Thu nhập, Nghề nghiệp."
+  },
+  {
+    "id": "design",
+    "parent": "brand",
+    "paths": {
+      "marketing": 3,
+      "creative": 2,
+      "branding": 2
+    },
+    "type": "Outpost",
+    "cluster": "Customer & Brand",
+    "title": "Design",
+    "subtitle": "Aesthetics",
+    "icon": "pencil-ruler",
+    "hexColor": "#EC4899",
+    "bentoSize": "Small",
+    "summary": "Thiết kế đồ họa, bao bì và trải nghiệm thị giác.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.8",
+    "tags": [
+      "Design",
+      "Creative"
+    ],
+    "landmarks": [
+      "ux-design",
+      "visual-hierarchy",
+      "packaging-design"
+    ],
+    "satellites": [
+      "brand-identity",
+      "content"
+    ],
+    "crosslinks": [
+      "art"
+    ],
+    "description": ""
+  },
+  {
+    "id": "digital",
+    "parent": "quan-tri",
+    "paths": {
+      "marketing": 2,
+      "business": 3,
+      "tech": 2
+    },
+    "type": "course",
+    "cluster": "Digital Tactics",
+    "title": "Digital Marketing",
+    "subtitle": "Online Presence",
+    "icon": "mobile-alt",
+    "hexColor": "#06B6D4",
+    "bentoSize": "Wide",
+    "summary": "Tổng quan các kênh tiếp thị số.",
+    "pGroup": 2,
+    "sortingContext": "DIG",
+    "bias": {},
+    "MKT": "0.9",
+    "BIZ": "0.7",
+    "TECH": "0.95",
+    "tags": [
+      "Digital",
+      "Online",
+      "Technology",
+      "Growth"
+    ],
+    "landmarks": [
+      "email-marketing",
+      "sem-ppc",
+      "seo",
+      "sem",
+      "social",
+      "content"
+    ],
+    "satellites": [
+      "email",
+      "analytics",
+      "cro"
+    ],
+    "crosslinks": [
+      "it",
+      "data-science",
+      "ecommerce"
+    ],
+    "resources": [
+      "name: \"Google Digital Garage\""
+    ],
+    "concepts": [
+      "Paid-Owned-Earned",
+      "Touchpoints"
+    ],
+    "description": "Hệ sinh thái Digital bao gồm SEO, SEM, Social Media."
+  },
+  {
+    "id": "direct-channel",
+    "parent": "phan-phoi",
+    "paths": {
+      "marketing": 3,
+      "digital": 2
+    },
+    "type": "Outpost",
+    "cluster": "Operations",
+    "title": "Kênh Trực tiếp (Direct)",
+    "subtitle": "D2C",
+    "icon": "handshake",
+    "hexColor": "#10B981",
+    "bentoSize": "Small",
+    "summary": "Bán hàng trực tiếp từ doanh nghiệp đến người tiêu dùng.",
+    "pGroup": null,
+    "sortingContext": "OPS",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Distribution",
+      "Sales"
+    ],
+    "landmarks": [
+      "dtc",
+      "e-commerce",
+      "company-store"
+    ],
+    "satellites": [
+      "customer-data",
+      "control"
+    ],
+    "crosslinks": [
+      "brand-experience",
+      "margin",
+      "relationship",
+      "e-commerce",
+      "sales-force"
+    ],
+    "description": "Ưu điểm: Kiểm soát tốt, lợi nhuận cao hơn.\nNhược điểm: Phạm vi tiếp cận hạn chế, chi phí vận hành cao.\n```"
+  },
+  {
+    "id": "display-fonts",
+    "parent": "typography",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Display Fonts",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Display Fonts trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "script",
+      "decorative"
+    ],
+    "satellites": [
+      "headlines",
+      "personality"
+    ],
+    "crosslinks": [
+      "typography",
+      "logo-design",
+      "attention"
+    ],
+    "description": ""
+  },
+  {
+    "id": "drip-campaign",
+    "parent": "email-marketing",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Drip Campaign",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Drip Campaign trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "welcome-series",
+      "nurture-sequence",
+      "re-engagement"
+    ],
+    "satellites": [
+      "automation",
+      "triggers"
+    ],
+    "crosslinks": [
+      "email-marketing",
+      "lead-nurturing",
+      "crm"
+    ],
+    "description": ""
+  },
+  {
+    "id": "e-books",
+    "parent": "content-marketing",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "E-books",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về E-books trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "cover-design",
+      "table-of-contents",
+      "chapters"
+    ],
+    "satellites": [
+      "landing-page",
+      "lead-magnet"
+    ],
+    "crosslinks": [
+      "content-marketing",
+      "lead-generation",
+      "authority"
+    ],
+    "description": ""
+  },
+  {
+    "id": "eeg",
+    "parent": "neuromarketing",
+    "paths": {
+      "marketing": 4,
+      "branding": 4
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "EEG (Điện não đồ)",
+    "subtitle": "Brainwave",
+    "icon": "wave-square",
+    "hexColor": "#8B5CF6",
+    "bentoSize": "Small",
+    "summary": "Đo hoạt động điện của não để đánh giá sự chú ý và cảm xúc.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Neuro",
+      "Tech"
+    ],
+    "landmarks": [
+      "brain-waves",
+      "attention-levels"
+    ],
+    "satellites": [
+      "engagement",
+      "arousal"
+    ],
+    "crosslinks": [
+      "neuromarketing",
+      "ad-testing",
+      "cognitive-load"
+    ],
+    "description": "Độ phân giải thời gian cao, chi phí thấp hơn fMRI.\n```"
+  },
+  {
+    "id": "email-marketing",
+    "parent": "digital",
+    "paths": {
+      "marketing": 3,
+      "digital": 2
+    },
+    "type": "Outpost",
+    "cluster": "Digital Tactics",
+    "title": "Email Marketing",
+    "subtitle": "Direct",
+    "icon": "envelope",
+    "hexColor": "#EAB308",
+    "bentoSize": "Small",
+    "summary": "Newsletter, Automation & Drip Campaigns.",
+    "pGroup": null,
+    "sortingContext": "DIG",
+    "bias": {},
+    "DIG": "0.7",
+    "MKT": "0.6",
+    "tags": [
+      "Email",
+      "Automation",
+      "Direct"
+    ],
+    "landmarks": [
+      "ab-testing",
+      "newsletter",
+      "drip-campaign"
+    ],
+    "satellites": [
+      "segmentation",
+      "personalization"
+    ],
+    "crosslinks": [
+      "crm",
+      "content"
+    ],
+    "description": ""
+  },
+  {
+    "id": "employee-engagement",
+    "parent": "corporate-culture",
+    "paths": {
+      "branding": 3,
+      "business": 3
+    },
+    "type": "Concept",
+    "cluster": "Customer & Brand",
+    "title": "Gắn kết Nhân viên (Employee Engagement)",
+    "subtitle": "Internal Buy-in",
+    "icon": "handshake",
+    "hexColor": "#34D399",
+    "bentoSize": "Small",
+    "summary": "Mức độ cam kết và nhiệt huyết của nhân viên với công ty.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.7",
+    "tags": [
+      "Culture",
+      "HR"
+    ],
+    "landmarks": [
+      "internal-comms",
+      "core-values"
+    ],
+    "satellites": [
+      "satisfaction",
+      "retention"
+    ],
+    "crosslinks": [
+      "internal-marketing",
+      "productivity"
+    ],
+    "description": "Gắn kết nhân viên, employee engagement, hài lòng, giữ chân nhân tài."
+  },
+  {
+    "id": "evaluation",
+    "parent": "decision-process",
+    "paths": {
+      "marketing": 4,
+      "branding": 3
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "3. Đánh giá Phương án",
+    "subtitle": "Evaluate",
+    "icon": "balance-scale",
+    "hexColor": "#F59E0B",
+    "bentoSize": "Small",
+    "summary": "So sánh các lựa chọn dựa trên các tiêu chí.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Process",
+      "Choice"
+    ],
+    "landmarks": [
+      "criteria",
+      "weighting"
+    ],
+    "satellites": [
+      "scoring",
+      "comparison"
+    ],
+    "crosslinks": [
+      "decision-process",
+      "consideration-set",
+      "metrics"
+    ],
+    "description": "Bộ nhãn hiệu biết đến -> Bộ xem xét -> Bộ lựa chọn."
+  },
+  {
+    "id": "extrinsic-motivation",
+    "parent": "motivation",
+    "paths": {
+      "marketing": 4,
+      "customer": 2
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "Động lực Ngoại tại",
+    "subtitle": "Outside",
+    "icon": "trophy",
+    "hexColor": "#EF4444",
+    "bentoSize": "Small",
+    "summary": "Thực hiện hành động vì phần thưởng hoặc tránh hình phạt.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Psychology",
+      "Motivation"
+    ],
+    "landmarks": [
+      "rewards",
+      "punishment",
+      "recognition"
+    ],
+    "satellites": [
+      "incentives",
+      "status"
+    ],
+    "crosslinks": [
+      "motivation",
+      "loyalty-program",
+      "gamification"
+    ],
+    "description": "Làm vì tiền, điểm thưởng, danh vọng.\n```"
+  },
+  {
+    "id": "eye-tracking",
+    "parent": "neuromarketing",
+    "paths": {
+      "marketing": 4,
+      "branding": 4
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "Eye Tracking",
+    "subtitle": "Gaze",
+    "icon": "eye",
+    "hexColor": "#8B5CF6",
+    "bentoSize": "Small",
+    "summary": "Theo dõi chuyển động mắt để biết khách hàng nhìn vào đâu.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Neuro",
+      "Tech"
+    ],
+    "landmarks": [
+      "heatmaps",
+      "gaze-plots",
+      "fixation"
+    ],
+    "satellites": [
+      "visual-hierarchy",
+      "f-pattern"
+    ],
+    "crosslinks": [
+      "neuromarketing",
+      "ux-design",
+      "cro\"vertising"
+    ],
+    "description": "Heatmap, Gaze plot.\n```"
+  },
+  {
+    "id": "facebook-ads",
+    "parent": "sem-ppc",
+    "paths": {
+      "marketing": 6,
+      "digital": 4
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Facebook Ads",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Facebook Ads trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "campaign-structure",
+      "ad-sets",
+      "creatives"
+    ],
+    "satellites": [
+      "pixel",
+      "lookalike-audience"
+    ],
+    "crosslinks": [
+      "social-media-marketing",
+      "paid-media",
+      "targeting"
+    ],
+    "description": ""
+  },
+  {
+    "id": "facebook-marketing",
+    "parent": "social-media",
+    "paths": {
+      "marketing": 6,
+      "digital": 4
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Facebook Marketing",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Facebook Marketing trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "page-management",
+      "groups",
+      "events"
+    ],
+    "satellites": [
+      "engagement",
+      "community-building"
+    ],
+    "crosslinks": [
+      "social-media",
+      "content-distribution",
+      "facebook-ads"
+    ],
+    "description": ""
+  },
+  {
+    "id": "geographic",
+    "parent": "market-segmentation",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Geographic",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Geographic trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "region",
+      "climate",
+      "urban-rural"
+    ],
+    "satellites": [
+      "population-density",
+      "culture"
+    ],
+    "crosslinks": [
+      "segmentation",
+      "glocalization",
+      "distribution"
+    ],
+    "description": ""
+  },
+  {
+    "id": "geometric-logo",
+    "parent": "abstract-mark",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Geometric Logo",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Geometric Logo trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "shapes",
+      "symmetry"
+    ],
+    "satellites": [
+      "modernity",
+      "stability"
+    ],
+    "crosslinks": [
+      "logo-design",
+      "minimalism",
+      "tech-brands"
+    ],
+    "description": ""
+  },
+  {
+    "id": "price",
+    "parent": "mix",
+    "paths": {
+      "marketing": 3,
+      "business": 3,
+      "finance": 3
+    },
+    "type": "Outpost",
+    "cluster": "The 4Ps Detail",
+    "title": "Giá (Price)",
+    "subtitle": "Valuation",
+    "icon": "tags",
+    "hexColor": "#22C55E",
+    "bentoSize": "Small",
+    "summary": "Định giá thâm nhập, hớt váng, tâm lý & chiết khấu.",
+    "pGroup": null,
+    "sortingContext": "4PS",
+    "bias": {},
+    "4PS": "0.9",
+    "MKT": "0.8",
+    "FIN": "0.9",
+    "tags": [
+      "Price",
+      "Pricing Strategy",
+      "Revenue",
+      "Profit"
+    ],
+    "landmarks": [
+      "skimming",
+      "penetration",
+      "psychological-pricing"
+    ],
+    "satellites": [
+      "discounts",
+      "payment-terms"
+    ],
+    "crosslinks": [
+      "finance",
+      "accounting",
+      "sales"
+    ],
+    "resources": [],
+    "concepts": [
+      "Price Elasticity",
+      "Skimming"
+    ],
+    "description": "Chiến lược giá để tối ưu hóa lợi nhuận và thị phần."
+  },
+  {
+    "id": "goals",
+    "parent": "persona",
+    "paths": {
+      "marketing": 4,
+      "branding": 3
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "Mục tiêu (Goals)",
+    "subtitle": "Goal",
+    "icon": "bullseye",
+    "hexColor": "#10B981",
+    "bentoSize": "Small",
+    "summary": "Điều mà khách hàng muốn đạt được.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Persona",
+      "Motivation"
+    ],
+    "landmarks": [
+      "personal-goals",
+      "professional-goals"
+    ],
+    "satellites": [
+      "aspirations",
+      "milestones"
+    ],
+    "crosslinks": [
+      "motivation",
+      "jobs-to-be-done",
+      "persona"
+    ],
+    "description": "Mục tiêu cá nhân, mục tiêu nghề nghiệp."
+  },
+  {
+    "id": "google-ads",
+    "parent": "sem-ppc",
+    "paths": {
+      "marketing": 6,
+      "digital": 4
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Google Ads",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Google Ads trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "search-ads",
+      "display-ads",
+      "shopping-ads"
+    ],
+    "satellites": [
+      "ad-rank",
+      "quality-score"
+    ],
+    "crosslinks": [
+      "ppc",
+      "sem",
+      "keyword-research"
+    ],
+    "description": ""
+  },
+  {
+    "id": "growth-potential",
+    "parent": "targeting",
+    "paths": {
+      "marketing": 4
+    },
+    "type": "Asteroid",
+    "cluster": "Strategy Core",
+    "title": "Tiềm năng Tăng trưởng",
+    "subtitle": "Growth",
+    "icon": "chart-line",
+    "hexColor": "#10B981",
+    "bentoSize": "Small",
+    "summary": "Khả năng mở rộng của thị trường trong tương lai.",
+    "pGroup": null,
+    "sortingContext": "STRAT",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Strategy",
+      "Future"
+    ],
+    "landmarks": [
+      "market-trends",
+      "adoption-rate",
+      "scalability"
+    ],
+    "satellites": [
+      "cagr",
+      "emerging-markets"
+    ],
+    "crosslinks": [
+      "trends",
+      "forecasting",
+      "pestel"
+    ],
+    "description": "CAGR."
+  },
+  {
+    "id": "behavior",
+    "parent": "quan-tri",
+    "paths": {
+      "marketing": 2,
+      "business": 3
+    },
+    "type": "Sector Hub",
+    "cluster": "Customer & Brand",
+    "title": "Hành vi Khách hàng",
+    "subtitle": "Psychology",
+    "icon": "brain",
+    "hexColor": "#8B5CF6",
+    "bentoSize": "Wide",
+    "summary": "Mô hình ra quyết định mua hàng.",
+    "pGroup": 1,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.85",
+    "BIZ": "0.6",
+    "tags": [
+      "Psychology",
+      "Insight",
+      "Decision Making",
+      "Behavior"
+    ],
+    "landmarks": [
+      "crm",
+      "decision-process",
+      "motivation",
+      "perception"
+    ],
+    "satellites": [
+      "neuromarketing",
+      "culture"
+    ],
+    "crosslinks": [
+      "sales",
+      "customer-service"
+    ],
+    "resources": [],
+    "concepts": [
+      "Maslow",
+      "Insight"
+    ],
+    "description": "Tại sao họ mua? Yếu tố nào tác động?"
+  },
+  {
+    "id": "heros-journey",
+    "parent": "storytelling",
+    "paths": {
+      "marketing": 4,
+      "creative": 3,
+      "customer": 2
+    },
+    "type": "Method",
+    "cluster": "Customer & Brand",
+    "title": "Hero's Journey",
+    "subtitle": "Monomyth",
+    "icon": "map-signs",
+    "hexColor": "#F59E0B",
+    "bentoSize": "Small",
+    "summary": "Hành trình người hùng - Cấu trúc kể chuyện kinh điển.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.8",
+    "tags": [
+      "Story",
+      "Structure"
+    ],
+    "landmarks": [
+      "call-to-adventure",
+      "transformation"
+    ],
+    "satellites": [
+      "brand-archetype"
+    ],
+    "crosslinks": [
+      "content-marketing"
+    ],
+    "description": ""
+  },
+  {
+    "id": "indirect-channel",
+    "parent": "phan-phoi",
+    "paths": {
+      "marketing": 3,
+      "digital": 2
+    },
+    "type": "Outpost",
+    "cluster": "Operations",
+    "title": "Kênh Gián tiếp (Indirect)",
+    "subtitle": "Intermediary",
+    "icon": "truck",
+    "hexColor": "#3B82F6",
+    "bentoSize": "Small",
+    "summary": "Bán hàng thông qua các trung gian phân phối.",
+    "pGroup": null,
+    "sortingContext": "OPS",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Distribution",
+      "Retail"
+    ],
+    "landmarks": [
+      "distributors",
+      "wholesalers",
+      "retailers"
+    ],
+    "satellites": [
+      "channel-conflict",
+      "margin-sharing"
+    ],
+    "crosslinks": [
+      "supply-chain",
+      "partnerships",
+      "reach",
+      "supply-chain",
+      "trade-marketing"
+    ],
+    "description": "Ưu điểm: Mở rộng phạm vi nhanh, tận dụng mạng lưới có sẵn.\nNhược điểm: Chia sẻ lợi nhuận, mất kiểm soát hình ảnh."
+  },
+  {
+    "id": "infographic",
+    "parent": "content-marketing",
+    "paths": {
+      "marketing": 4
+    },
+    "type": "Asteroid",
+    "cluster": "Content",
+    "title": "Infographic",
+    "subtitle": "Data",
+    "icon": "chart-pie",
+    "hexColor": "#F59E0B",
+    "bentoSize": "Small",
+    "summary": "Trực quan hóa thông tin và dữ liệu.",
+    "pGroup": null,
+    "sortingContext": "CONTENT",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Content",
+      "Design"
+    ],
+    "landmarks": [
+      "data-visualization",
+      "flowchart",
+      "comparison"
+    ],
+    "satellites": [
+      "shareability",
+      "simplification"
+    ],
+    "crosslinks": [
+      "visual-content",
+      "content-marketing",
+      "design",
+      "data-visualization"
+    ],
+    "description": "Dễ chia sẻ, dễ hiểu."
+  },
+  {
+    "id": "infographics",
+    "parent": "content-marketing",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Infographics",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Infographics trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "data-points",
+      "visual-flow",
+      "icons"
+    ],
+    "satellites": [
+      "embed-code",
+      "social-shares"
+    ],
+    "crosslinks": [
+      "visual-content",
+      "link-building",
+      "simplification"
+    ],
+    "description": ""
+  },
+  {
+    "id": "information-search",
+    "parent": "decision-process",
+    "paths": {
+      "marketing": 4,
+      "customer": 2
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "2. Tìm kiếm Thông tin",
+    "subtitle": "Search",
+    "icon": "search",
+    "hexColor": "#F59E0B",
+    "bentoSize": "Small",
+    "summary": "Khách hàng tìm kiếm dữ liệu để giải quyết nhu cầu.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Process",
+      "Search"
+    ],
+    "landmarks": [
+      "internal-search",
+      "external-search"
+    ],
+    "satellites": [
+      "sources",
+      "credibility"
+    ],
+    "crosslinks": [
+      "decision-process",
+      "seo",
+      "content-marketing"
+    ],
+    "description": "Nguồn cá nhân, thương mại, công cộng, trải nghiệm.\n```"
+  },
+  {
+    "id": "innovation",
+    "parent": "core-values",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Innovation",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Innovation trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "disruptive-innovation",
+      "incremental-innovation"
+    ],
+    "satellites": [
+      "blue-ocean",
+      "design-thinking"
+    ],
+    "crosslinks": [
+      "npd",
+      "technology",
+      "growth"
+    ],
+    "description": ""
+  },
+  {
+    "id": "insight",
+    "parent": "stp",
+    "paths": {
+      "marketing": 3
+    },
+    "type": "Outpost",
+    "cluster": "Strategy Core",
+    "title": "Insight",
+    "subtitle": "Truth",
+    "icon": "lightbulb",
+    "hexColor": "#F59E0B",
+    "bentoSize": "Small",
+    "summary": "Sự thật ngầm hiểu về khách hàng.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "MKT": "0.9",
+    "tags": [
+      "Insight",
+      "Psychology",
+      "Data"
+    ],
+    "landmarks": [
+      "truth",
+      "tension",
+      "motivation"
+    ],
+    "satellites": [
+      "aha-moment",
+      "actionability"
+    ],
+    "crosslinks": [
+      "market-research",
+      "data-analysis",
+      "interview",
+      "observation",
+      "empathy"
+    ],
+    "description": "Insight không phải là sự thật hiển nhiên. Nó là động lực sâu xa thúc đẩy hành vi.\nCông thức: \"Tôi muốn... nhưng... vì vậy...\""
+  },
+  {
+    "id": "instagram-strategy",
+    "parent": "social-media",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Instagram Strategy",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Instagram Strategy trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "stories",
+      "reels",
+      "feed"
+    ],
+    "satellites": [
+      "influencers",
+      "shopping"
+    ],
+    "crosslinks": [
+      "visual-content",
+      "engagement",
+      "gen-z"
+    ],
+    "description": ""
+  },
+  {
+    "id": "integrity",
+    "parent": "core-values",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Integrity",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Integrity trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "honesty",
+      "ethics",
+      "accountability"
+    ],
+    "satellites": [
+      "trust",
+      "reputation"
+    ],
+    "crosslinks": [
+      "brand-values",
+      "leadership",
+      "csr"
+    ],
+    "description": ""
+  },
+  {
+    "id": "internal-comms",
+    "parent": "corporate-culture",
+    "paths": {
+      "branding": 3,
+      "business": 3
+    },
+    "type": "Method",
+    "cluster": "Customer & Brand",
+    "title": "Truyền thông Nội bộ (Internal Comms)",
+    "subtitle": "Inside Out",
+    "icon": "comments",
+    "hexColor": "#059669",
+    "bentoSize": "Small",
+    "summary": "Chiến lược thông tin để kết nối và định hướng nhân viên.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.7",
+    "tags": [
+      "Culture",
+      "Communication"
+    ],
+    "landmarks": [
+      "employee-engagement",
+      "core-values"
+    ],
+    "satellites": [
+      "newsletter",
+      "townhall"
+    ],
+    "crosslinks": [
+      "pr",
+      "crisis-management"
+    ],
+    "description": "Truyền thông nội bộ, internal communications, thông tin nội bộ."
+  },
+  {
+    "id": "intranet",
+    "parent": "internal-comms",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Intranet",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Intranet trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "knowledge-base",
+      "collaboration-tools"
+    ],
+    "satellites": [
+      "news",
+      "directory"
+    ],
+    "crosslinks": [
+      "internal-comms",
+      "productivity",
+      "remote-work"
+    ],
+    "description": ""
+  },
+  {
+    "id": "intrinsic-motivation",
+    "parent": "motivation",
+    "paths": {
+      "marketing": 4,
+      "customer": 2
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "Động lực Nội tại",
+    "subtitle": "Inside",
+    "icon": "heart",
+    "hexColor": "#EF4444",
+    "bentoSize": "Small",
+    "summary": "Thực hiện hành động vì sự thỏa mãn bên trong.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Psychology",
+      "Motivation"
+    ],
+    "landmarks": [
+      "autonomy",
+      "mastery",
+      "purpose"
+    ],
+    "satellites": [
+      "enjoyment",
+      "curiosity"
+    ],
+    "crosslinks": [
+      "motivation",
+      "self-actualization",
+      "gamification",
+      "hobby"
+    ],
+    "description": "Làm vì thích, vì đam mê."
+  },
+  {
+    "id": "involuntary-churn",
+    "parent": "churn-rate",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Involuntary Churn",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Involuntary Churn trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "payment-failure",
+      "policy-violation"
+    ],
+    "satellites": [
+      "dunning-management",
+      "account-updates"
+    ],
+    "crosslinks": [
+      "churn-rate",
+      "operations",
+      "billing"
+    ],
+    "description": ""
+  },
+  {
+    "id": "journalist-pitching",
+    "parent": "media-relations",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Journalist Pitching",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Journalist Pitching trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "press-release",
+      "media-list",
+      "angle"
+    ],
+    "satellites": [
+      "follow-up",
+      "relationship-building"
+    ],
+    "crosslinks": [
+      "pr",
+      "media-relations",
+      "storytelling"
+    ],
+    "description": ""
+  },
+  {
+    "id": "keyword-bidding",
+    "parent": "sem-ppc",
+    "paths": {
+      "marketing": 4
+    },
+    "type": "Asteroid",
+    "cluster": "Technology",
+    "title": "Đấu thầu Từ khóa",
+    "subtitle": "Bid",
+    "icon": "gavel",
+    "hexColor": "#3B82F6",
+    "bentoSize": "Small",
+    "summary": "Đặt giá thầu cho từ khóa trong quảng cáo tìm kiếm.",
+    "pGroup": null,
+    "sortingContext": "TECH",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "SEM",
+      "Ads"
+    ],
+    "landmarks": [
+      "cpc",
+      "cpm",
+      "cpa"
+    ],
+    "satellites": [
+      "manual-bidding",
+      "automated-bidding"
+    ],
+    "crosslinks": [
+      "budget-management",
+      "roi",
+      "auction-insights",
+      "google-ads",
+      "quality-score"
+    ],
+    "description": "CPC, CPA, CPM."
+  },
+  {
+    "id": "keyword-research",
+    "parent": "seo",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Keyword Research",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Keyword Research trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "search-volume",
+      "keyword-difficulty",
+      "intent"
+    ],
+    "satellites": [
+      "long-tail",
+      "competitor-keywords"
+    ],
+    "crosslinks": [
+      "seo",
+      "content-strategy",
+      "google-ads"
+    ],
+    "description": ""
+  },
+  {
+    "id": "label-design",
+    "parent": "packaging-design",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Label Design",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Label Design trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "hierarchy",
+      "typography",
+      "imagery"
+    ],
+    "satellites": [
+      "compliance",
+      "shelf-appeal"
+    ],
+    "crosslinks": [
+      "packaging-design",
+      "branding",
+      "consumer-psychology"
+    ],
+    "description": ""
+  },
+  {
+    "id": "lead-management",
+    "parent": "crm",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Lead Management",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Lead Management trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "lead-scoring",
+      "lead-nurturing",
+      "lead-qualification"
+    ],
+    "satellites": [
+      "mql",
+      "sql"
+    ],
+    "crosslinks": [
+      "crm",
+      "sales-pipeline",
+      "marketing-automation"
+    ],
+    "description": ""
+  },
+  {
+    "id": "link-building",
+    "parent": "seo",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Link Building",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Link Building trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "outreach",
+      "content-assets",
+      "broken-link-building"
+    ],
+    "satellites": [
+      "domain-authority",
+      "anchor-text"
+    ],
+    "crosslinks": [
+      "off-page-seo",
+      "pr",
+      "networking"
+    ],
+    "description": ""
+  },
+  {
+    "id": "linkedin-b2b",
+    "parent": "social-media",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "LinkedIn B2B",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về LinkedIn B2B trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "personal-branding",
+      "company-page",
+      "networking"
+    ],
+    "satellites": [
+      "lead-gen",
+      "thought-leadership"
+    ],
+    "crosslinks": [
+      "b2b-marketing",
+      "professional-development",
+      "sales-navigator"
+    ],
+    "description": ""
+  },
+  {
+    "id": "logo",
+    "parent": "brand-identity",
+    "paths": {
+      "marketing": 4,
+      "design": 3,
+      "branding": 4
+    },
+    "type": "Method",
+    "cluster": "Customer & Brand",
+    "title": "Logo",
+    "subtitle": "Symbol",
+    "icon": "shapes",
+    "hexColor": "#F43F5E",
+    "bentoSize": "Small",
+    "summary": "Biểu tượng nhận diện cốt lõi của thương hiệu.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.9",
+    "tags": [
+      "Design",
+      "Identity"
+    ],
+    "landmarks": [
+      "logomark",
+      "logotype"
+    ],
+    "satellites": [
+      "color-palette"
+    ],
+    "crosslinks": [
+      "trademark"
+    ],
+    "description": ""
+  },
+  {
+    "id": "logomark",
+    "parent": "logo",
+    "paths": {
+      "marketing": 5,
+      "design": 4,
+      "branding": 4
+    },
+    "type": "Element",
+    "cluster": "Customer & Brand",
+    "title": "Logomark",
+    "subtitle": "Icon",
+    "icon": "icons",
+    "hexColor": "#F43F5E",
+    "bentoSize": "Small",
+    "summary": "Biểu tượng hình ảnh (không có chữ) của logo.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.8",
+    "tags": [
+      "Design",
+      "Symbol"
+    ],
+    "landmarks": [
+      "abstract-mark",
+      "pictorial-mark"
+    ],
+    "satellites": [
+      "logotype"
+    ],
+    "crosslinks": [
+      "iconography"
+    ],
+    "description": ""
+  },
+  {
+    "id": "loyalty-program",
+    "parent": "crm",
+    "paths": {
+      "marketing": 4,
+      "branding": 4
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "Chương trình Khách hàng thân thiết",
+    "subtitle": "Loyalty",
+    "icon": "award",
+    "hexColor": "#10B981",
+    "bentoSize": "Small",
+    "summary": "Hệ thống thưởng để giữ chân khách hàng.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "CRM",
+      "Retention"
+    ],
+    "landmarks": [
+      "points-system",
+      "tiers",
+      "rewards"
+    ],
+    "satellites": [
+      "membership",
+      "exclusivity"
+    ],
+    "crosslinks": [
+      "retention",
+      "gamification",
+      "brand-loyalty"
+    ],
+    "description": "Tích điểm, Hạng thành viên.\n```"
+  },
+  {
+    "id": "market-size",
+    "parent": "targeting",
+    "paths": {
+      "marketing": 4
+    },
+    "type": "Asteroid",
+    "cluster": "Strategy Core",
+    "title": "Quy mô Thị trường",
+    "subtitle": "Size",
+    "icon": "chart-area",
+    "hexColor": "#10B981",
+    "bentoSize": "Small",
+    "summary": "Tổng giá trị hoặc sản lượng của thị trường mục tiêu.",
+    "pGroup": null,
+    "sortingContext": "STRAT",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Strategy",
+      "Data"
+    ],
+    "landmarks": [
+      "tam",
+      "sam",
+      "som"
+    ],
+    "satellites": [
+      "market-volume",
+      "market-value"
+    ],
+    "crosslinks": [
+      "market-research",
+      "forecasting",
+      "revenue-potential"
+    ],
+    "description": "Đủ lớn để sinh lời?"
+  },
+  {
+    "id": "mix",
+    "parent": "quan-tri",
+    "paths": {
+      "marketing": 2,
+      "business": 3
+    },
+    "type": "Sector Hub",
+    "cluster": "Strategy Core",
+    "title": "Marketing Mix (4Ps)",
+    "subtitle": "Tactical Framework",
+    "icon": "layer-group",
+    "hexColor": "#F97316",
+    "bentoSize": "Wide",
+    "summary": "Phối thức 4P: Product, Price, Place, Promotion.",
+    "pGroup": 2,
+    "sortingContext": "4PS",
+    "bias": {},
+    "MKT": "0.95",
+    "BIZ": "0.75",
+    "tags": [
+      "4Ps",
+      "Tactics",
+      "Execution",
+      "Planning"
+    ],
+    "landmarks": [
+      "goods",
+      "product",
+      "price",
+      "place",
+      "promo"
+    ],
+    "satellites": [
+      "people",
+      "process",
+      "physical-evidence"
+    ],
+    "crosslinks": [
+      "operations",
+      "finance",
+      "logistics"
+    ],
+    "resources": [],
+    "concepts": [
+      "4Ps vs 4Cs",
+      "Integrated Marketing"
+    ],
+    "description": "Bộ công cụ chiến thuật để đưa sản phẩm ra thị trường thành công."
+  },
+  {
+    "id": "mass-marketing",
+    "parent": "targeting",
+    "paths": {
+      "marketing": 6,
+      "digital": 4
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Mass Marketing",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Mass Marketing trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "undifferentiated-strategy",
+      "economies-of-scale"
+    ],
+    "satellites": [
+      "mass-media",
+      "broad-appeal"
+    ],
+    "crosslinks": [
+      "market-share",
+      "brand-awareness",
+      "fmcg"
+    ],
+    "description": ""
+  },
+  {
+    "id": "media-monitoring",
+    "parent": "media-relations",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Media Monitoring",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Media Monitoring trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "sentiment-analysis",
+      "share-of-voice",
+      "mentions"
+    ],
+    "satellites": [
+      "alerts",
+      "crisis-management"
+    ],
+    "crosslinks": [
+      "pr",
+      "social-listening",
+      "brand-reputation"
+    ],
+    "description": ""
+  },
+  {
+    "id": "media-relations",
+    "parent": "public-relations",
+    "paths": {
+      "marketing": 4
+    },
+    "type": "Asteroid",
+    "cluster": "Promotion",
+    "title": "Quan hệ Báo chí",
+    "subtitle": "Press",
+    "icon": "newspaper",
+    "hexColor": "#6B7280",
+    "bentoSize": "Small",
+    "summary": "Xây dựng mối quan hệ tốt đẹp với nhà báo và cơ quan truyền thông.",
+    "pGroup": null,
+    "sortingContext": "PROMO",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "PR",
+      "Media"
+    ],
+    "landmarks": [
+      "journalist-pitching",
+      "press-kit"
+    ],
+    "satellites": [
+      "relationships",
+      "coverage"
+    ],
+    "crosslinks": [
+      "public-relations",
+      "influencer-marketing",
+      "earned-media",
+      "journalist-pitching"
+    ],
+    "description": "Booking bài, Tổ chức họp báo."
+  },
+  {
+    "id": "micro-marketing",
+    "parent": "targeting",
+    "paths": {
+      "marketing": 6,
+      "digital": 4
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Micro-Marketing",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Micro-Marketing trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "local-marketing",
+      "individual-marketing"
+    ],
+    "satellites": [
+      "personalization",
+      "hyper-targeting"
+    ],
+    "crosslinks": [
+      "niche-marketing",
+      "segmentation",
+      "crm"
+    ],
+    "description": ""
+  },
+  {
+    "id": "minimalist-icon",
+    "parent": "abstract-mark",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Minimalist Icon",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Minimalist Icon trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "reduction",
+      "clarity"
+    ],
+    "satellites": [
+      "scalability",
+      "versatility"
+    ],
+    "crosslinks": [
+      "flat-design",
+      "ui-design",
+      "modern-branding"
+    ],
+    "description": ""
+  },
+  {
+    "id": "motivation",
+    "parent": "behavior",
+    "paths": {
+      "marketing": 3,
+      "branding": 2
+    },
+    "type": "Outpost",
+    "cluster": "Customer & Brand",
+    "title": "Động lực (Motivation)",
+    "subtitle": "Drive",
+    "icon": "fire",
+    "hexColor": "#EF4444",
+    "bentoSize": "Small",
+    "summary": "Các yếu tố thúc đẩy hành động mua hàng.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Psychology",
+      "Motivation",
+      "Needs"
+    ],
+    "landmarks": [
+      "intrinsic-motivation",
+      "extrinsic-motivation",
+      "needs",
+      "wants",
+      "drives"
+    ],
+    "satellites": [
+      "intensity",
+      "direction"
+    ],
+    "crosslinks": [
+      "maslow",
+      "insight",
+      "decision-process",
+      "emotional-marketing"
+    ],
+    "description": "Động lực nội tại và ngoại tại. Tháp nhu cầu Maslow."
+  },
+  {
+    "id": "nps",
+    "parent": "brand-loyalty",
+    "paths": {
+      "marketing": 4,
+      "data": 3,
+      "branding": 4
+    },
+    "type": "Metric",
+    "cluster": "Customer & Brand",
+    "title": "NPS (Net Promoter Score)",
+    "subtitle": "Advocacy",
+    "icon": "smile",
+    "hexColor": "#10B981",
+    "bentoSize": "Small",
+    "summary": "Chỉ số đo lường khả năng giới thiệu thương hiệu.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.85",
+    "tags": [
+      "Metric",
+      "Loyalty"
+    ],
+    "landmarks": [
+      "promoters",
+      "detractors"
+    ],
+    "satellites": [
+      "customer-satisfaction"
+    ],
+    "crosslinks": [
+      "customer-service"
+    ],
+    "description": ""
+  },
+  {
+    "id": "neuromarketing",
+    "parent": "behavior",
+    "paths": {
+      "marketing": 3,
+      "branding": 2,
+      "digital": 2
+    },
+    "type": "Outpost",
+    "cluster": "Customer & Brand",
+    "title": "Neuromarketing",
+    "subtitle": "Neuro",
+    "icon": "dna",
+    "hexColor": "#8B5CF6",
+    "bentoSize": "Small",
+    "summary": "Ứng dụng khoa học thần kinh vào marketing.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.7",
+    "tags": [
+      "Neuro",
+      "Science",
+      "Technology"
+    ],
+    "landmarks": [
+      "eeg",
+      "eye-tracking",
+      "fmri",
+      "limbic-system",
+      "cortex"
+    ],
+    "satellites": [
+      "biometrics",
+      "facial-coding"
+    ],
+    "crosslinks": [
+      "psychology",
+      "consumer-behavior",
+      "ux-design"
+    ],
+    "description": "Sử dụng EEG, Eye tracking để hiểu phản ứng vô thức của khách hàng.\n```"
+  },
+  {
+    "id": "npd",
+    "parent": "san-pham",
+    "paths": {
+      "marketing": 3
+    },
+    "type": "Outpost",
+    "cluster": "Product",
+    "title": "Phát triển Sản phẩm mới (NPD)",
+    "subtitle": "Innovation",
+    "icon": "lightbulb",
+    "hexColor": "#F59E0B",
+    "bentoSize": "Medium",
+    "summary": "Quy trình tạo ra sản phẩm mới từ ý tưởng đến thị trường.",
+    "pGroup": null,
+    "sortingContext": "PROD",
+    "bias": {},
+    "MKT": "0.9",
+    "tags": [
+      "Product",
+      "Innovation"
+    ],
+    "landmarks": [
+      "idea-generation",
+      "concept-testing",
+      "commercialization"
+    ],
+    "satellites": [
+      "prototyping",
+      "mvp"
+    ],
+    "crosslinks": [
+      "innovation",
+      "market-research",
+      "go-to-market",
+      "market-research",
+      "prototyping"
+    ],
+    "description": "Idea Generation -> Screening -> Concept Testing -> Business Analysis -> Development -> Test Marketing -> Commercialization.\n```"
+  },
+  {
+    "id": "newsletter",
+    "parent": "email-marketing",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Newsletter",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Newsletter trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "subject-line",
+      "personalization",
+      "cta"
+    ],
+    "satellites": [
+      "open-rate",
+      "click-rate"
+    ],
+    "crosslinks": [
+      "email-marketing",
+      "retention",
+      "nurturing"
+    ],
+    "description": ""
+  },
+  {
+    "id": "niche-marketing",
+    "parent": "targeting",
+    "paths": {
+      "marketing": 6,
+      "digital": 4
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Niche Marketing",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Niche Marketing trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "specialization",
+      "focused-strategy"
+    ],
+    "satellites": [
+      "long-tail",
+      "micro-influencers"
+    ],
+    "crosslinks": [
+      "segmentation",
+      "loyalty",
+      "differentiation"
+    ],
+    "description": ""
+  },
+  {
+    "id": "norms",
+    "parent": "culture",
+    "paths": {
+      "branding": 3,
+      "business": 3
+    },
+    "type": "Concept",
+    "cluster": "Customer & Brand",
+    "title": "Chuẩn mực (Norms)",
+    "subtitle": "Rules of Conduct",
+    "icon": "gavel",
+    "hexColor": "#6366F1",
+    "bentoSize": "Small",
+    "summary": "Quy tắc ứng xử và tiêu chuẩn xã hội được chấp nhận.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.7",
+    "tags": [
+      "Culture",
+      "Social"
+    ],
+    "landmarks": [
+      "values",
+      "rituals"
+    ],
+    "satellites": [
+      "customs",
+      "etiquette"
+    ],
+    "crosslinks": [
+      "social-pressure",
+      "conformity"
+    ],
+    "description": "Chuẩn mực xã hội, quy tắc ứng xử, phong tục."
+  },
+  {
+    "id": "off-page-seo",
+    "parent": "seo",
+    "paths": {
+      "marketing": 6,
+      "digital": 4
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Off-Page SEO",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Off-Page SEO trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "backlinks",
+      "social-signals",
+      "brand-mentions"
+    ],
+    "satellites": [
+      "guest-blogging",
+      "influencer-outreach"
+    ],
+    "crosslinks": [
+      "link-building",
+      "pr",
+      "authority"
+    ],
+    "description": ""
+  },
+  {
+    "id": "omnichannel",
+    "parent": "phan-phoi",
+    "paths": {
+      "marketing": 3,
+      "digital": 2
+    },
+    "type": "Outpost",
+    "cluster": "Operations",
+    "title": "Omnichannel",
+    "subtitle": "Seamless",
+    "icon": "sync",
+    "hexColor": "#8B5CF6",
+    "bentoSize": "Medium",
+    "summary": "Trải nghiệm mua sắm liền mạch đa kênh.",
+    "pGroup": null,
+    "sortingContext": "OPS",
+    "bias": {},
+    "MKT": "0.9",
+    "tags": [
+      "Distribution",
+      "Tech",
+      "CX"
+    ],
+    "landmarks": [
+      "seamless-experience",
+      "integrated-data"
+    ],
+    "satellites": [
+      "click-and-collect",
+      "mobile-app"
+    ],
+    "crosslinks": [
+      "customer-journey",
+      "digital-transformation",
+      "cx",
+      "customer-journey",
+      "digital-marketing",
+      "crm"
+    ],
+    "description": "Kết hợp Online và Offline. Khách hàng có thể mua online nhận tại cửa hàng (BOPIS)."
+  },
+  {
+    "id": "on-page-seo",
+    "parent": "seo",
+    "paths": {
+      "marketing": 6,
+      "digital": 4
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "On-Page SEO",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về On-Page SEO trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "keyword-optimization",
+      "meta-tags",
+      "content-quality"
+    ],
+    "satellites": [
+      "internal-linking",
+      "image-alt-text"
+    ],
+    "crosslinks": [
+      "technical-seo",
+      "user-experience",
+      "content-marketing"
+    ],
+    "description": ""
+  },
+  {
+    "id": "organic-shape",
+    "parent": "abstract-mark",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Organic Shape",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Organic Shape trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "natural-forms",
+      "fluidity"
+    ],
+    "satellites": [
+      "approachability",
+      "creativity"
+    ],
+    "crosslinks": [
+      "logo-design",
+      "human-centric",
+      "lifestyle-brands"
+    ],
+    "description": ""
+  },
+  {
+    "id": "pod",
+    "parent": "positioning",
+    "paths": {
+      "marketing": 4
+    },
+    "type": "Asteroid",
+    "cluster": "Strategy Core",
+    "title": "Điểm khác biệt (POD)",
+    "subtitle": "Diff",
+    "icon": "not-equal",
+    "hexColor": "#8B5CF6",
+    "bentoSize": "Small",
+    "summary": "Points of Difference - Những điểm mạnh mà chỉ thương hiệu bạn có.",
+    "pGroup": null,
+    "sortingContext": "STRAT",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Strategy",
+      "Differentiation"
+    ],
+    "landmarks": [
+      "performance-advantage",
+      "design-advantage",
+      "price-advantage"
+    ],
+    "satellites": [
+      "competitive-edge"
+    ],
+    "crosslinks": [
+      "usp",
+      "competitive-advantage",
+      "positioning"
+    ],
+    "description": "Lý do khách hàng chọn bạn thay vì đối thủ."
+  },
+  {
+    "id": "pop",
+    "parent": "positioning",
+    "paths": {
+      "marketing": 4
+    },
+    "type": "Asteroid",
+    "cluster": "Strategy Core",
+    "title": "Điểm tương đồng (POP)",
+    "subtitle": "Same",
+    "icon": "equals",
+    "hexColor": "#8B5CF6",
+    "bentoSize": "Small",
+    "summary": "Points of Parity - Những điểm cần thiết để được coi là đối thủ cạnh tranh.",
+    "pGroup": null,
+    "sortingContext": "STRAT",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Strategy",
+      "Standard"
+    ],
+    "landmarks": [
+      "category-pop",
+      "competitive-pop"
+    ],
+    "satellites": [
+      "industry-standard"
+    ],
+    "crosslinks": [
+      "category-membership",
+      "hygiene-factors",
+      "table-stakes"
+    ],
+    "description": "Điều kiện cần để gia nhập sân chơi."
+  },
+  {
+    "id": "pr",
+    "parent": "promo",
+    "paths": {
+      "marketing": 3
+    },
+    "type": "Outpost",
+    "cluster": "The 4Ps Detail",
+    "title": "PR (Public Relations)",
+    "subtitle": "Reputation",
+    "icon": "newspaper",
+    "hexColor": "#6366F1",
+    "bentoSize": "Small",
+    "summary": "Quan hệ công chúng và quản trị danh tiếng.",
+    "pGroup": null,
+    "sortingContext": "4PS",
+    "bias": {},
+    "4PS": "0.7",
+    "tags": [
+      "PR",
+      "Reputation"
+    ],
+    "landmarks": [
+      "press-release",
+      "crisis-management",
+      "media-relations"
+    ],
+    "satellites": [
+      "social",
+      "brand"
+    ],
+    "crosslinks": [
+      "media"
+    ],
+    "description": ""
+  },
+  {
+    "id": "packaging-design",
+    "parent": "design",
+    "paths": {
+      "branding": 3,
+      "creative": 3
+    },
+    "type": "Method",
+    "cluster": "Customer & Brand",
+    "title": "Thiết kế Bao bì (Packaging Design)",
+    "subtitle": "Product Face",
+    "icon": "box-open",
+    "hexColor": "#DB2777",
+    "bentoSize": "Small",
+    "summary": "Thiết kế vỏ hộp và bao bì sản phẩm để thu hút và bảo vệ.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.7",
+    "tags": [
+      "Design",
+      "Product"
+    ],
+    "landmarks": [
+      "visual-hierarchy",
+      "brand-identity"
+    ],
+    "satellites": [
+      "materials",
+      "unboxing"
+    ],
+    "crosslinks": [
+      "product",
+      "shelf-impact"
+    ],
+    "description": "Thiết kế bao bì, vỏ hộp, nhãn mác, trải nghiệm mở hộp."
+  },
+  {
+    "id": "pain-points",
+    "parent": "persona",
+    "paths": {
+      "marketing": 4,
+      "customer": 2
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "Nỗi đau (Pain Points)",
+    "subtitle": "Pain",
+    "icon": "frown",
+    "hexColor": "#10B981",
+    "bentoSize": "Small",
+    "summary": "Vấn đề hoặc khó khăn mà khách hàng đang gặp phải.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Persona",
+      "Insight"
+    ],
+    "landmarks": [
+      "financial-pain",
+      "productivity-pain",
+      "process-pain"
+    ],
+    "satellites": [
+      "support-pain",
+      "friction"
+    ],
+    "crosslinks": [
+      "customer-journey",
+      "solution-selling",
+      "empathy-map"
+    ],
+    "description": "Tài chính, Năng suất, Quy trình, Hỗ trợ."
+  },
+  {
+    "id": "penetration",
+    "parent": "gia",
+    "paths": {
+      "marketing": 3
+    },
+    "type": "Outpost",
+    "cluster": "Strategy Core",
+    "title": "Thâm nhập (Penetration)",
+    "subtitle": "Low Price",
+    "icon": "level-down-alt",
+    "hexColor": "#EF4444",
+    "bentoSize": "Small",
+    "summary": "Đặt giá thấp để nhanh chóng chiếm thị phần.",
+    "pGroup": null,
+    "sortingContext": "STRAT",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Pricing",
+      "Strategy"
+    ],
+    "landmarks": [
+      "low-initial-price",
+      "market-share"
+    ],
+    "satellites": [
+      "mass-market",
+      "price-sensitive"
+    ],
+    "crosslinks": [
+      "pricing-strategy",
+      "competition",
+      "volume",
+      "market-share",
+      "mass-marketing"
+    ],
+    "description": "Thường áp dụng cho hàng tiêu dùng, dịch vụ mới cần thu hút người dùng nhanh."
+  },
+  {
+    "id": "perceived-quality",
+    "parent": "brand-equity",
+    "paths": {
+      "marketing": 4,
+      "branding": 3
+    },
+    "type": "Asteroid",
+    "cluster": "Brand",
+    "title": "Chất lượng Cảm nhận",
+    "subtitle": "Quality",
+    "icon": "star",
+    "hexColor": "#F43F5E",
+    "bentoSize": "Small",
+    "summary": "Đánh giá của khách hàng về sự ưu việt của sản phẩm.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Brand",
+      "Quality"
+    ],
+    "landmarks": [
+      "durability",
+      "reliability",
+      "aesthetics",
+      "features"
+    ],
+    "satellites": [
+      "reliability",
+      "durability"
+    ],
+    "crosslinks": [
+      "customer-satisfaction",
+      "product-quality",
+      "brand-equity"
+    ],
+    "description": "Không phải chất lượng kỹ thuật thực tế, mà là cảm nhận chủ quan."
+  },
+  {
+    "id": "perception",
+    "parent": "behavior",
+    "paths": {
+      "marketing": 3,
+      "branding": 2
+    },
+    "type": "Outpost",
+    "cluster": "Customer & Brand",
+    "title": "Nhận thức (Perception)",
+    "subtitle": "Sense",
+    "icon": "eye",
+    "hexColor": "#3B82F6",
+    "bentoSize": "Small",
+    "summary": "Cách khách hàng tiếp nhận và xử lý thông tin về thương hiệu.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Psychology",
+      "Perception",
+      "Brand Image"
+    ],
+    "landmarks": [
+      "selective-attention",
+      "selective-distortion",
+      "selective-retention",
+      "exposure",
+      "interpretation"
+    ],
+    "satellites": [
+      "sensory-threshold",
+      "subliminal-perception"
+    ],
+    "crosslinks": [
+      "brand-identity",
+      "positioning",
+      "neuromarketing",
+      "sensory-marketing"
+    ],
+    "description": "Quy trình: Chọn lọc -> Sắp xếp -> Giải thích."
+  },
+  {
+    "id": "persona",
+    "parent": "stp",
+    "paths": {
+      "marketing": 3
+    },
+    "type": "Outpost",
+    "cluster": "Strategy Core",
+    "title": "Chân dung Khách hàng (Persona)",
+    "subtitle": "Avatar",
+    "icon": "user-circle",
+    "hexColor": "#10B981",
+    "bentoSize": "Small",
+    "summary": "Hồ sơ giả định về khách hàng lý tưởng.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Persona",
+      "Customer",
+      "Insight"
+    ],
+    "landmarks": [
+      "demographics",
+      "psychographics",
+      "behavioral",
+      "pain-points",
+      "goals"
+    ],
+    "satellites": [
+      "scenario",
+      "quote"
+    ],
+    "crosslinks": [
+      "segmentation",
+      "targeting",
+      "empathy-map",
+      "psychographic"
+    ],
+    "description": "Xây dựng Persona: Tên, Tuổi, Nghề nghiệp, Nỗi đau (Pain points), Mục tiêu (Goals)."
+  },
+  {
+    "id": "goods",
+    "parent": "mix",
+    "paths": {
+      "marketing": 3,
+      "business": 3
+    },
+    "type": "Outpost",
+    "cluster": "The 4Ps Detail",
+    "title": "Phân loại Hàng hóa",
+    "subtitle": "Goods Class",
+    "icon": "shopping-cart",
+    "hexColor": "#F59E0B",
+    "bentoSize": "Tall",
+    "summary": "Đặc dụng, Thông dụng, Mua sắm.",
+    "pGroup": null,
+    "sortingContext": "4PS",
+    "bias": {},
+    "4PS": "0.6",
+    "MKT": "0.5",
+    "tags": [
+      "Product",
+      "Classification",
+      "Inventory"
+    ],
+    "landmarks": [
+      "convenience",
+      "shopping",
+      "specialty"
+    ],
+    "satellites": [
+      "unsought",
+      "industrial"
+    ],
+    "crosslinks": [
+      "logistics",
+      "procurement"
+    ],
+    "resources": [],
+    "concepts": [
+      "Convenience Goods",
+      "Shopping Goods",
+      "Specialty Goods"
+    ],
+    "description": "Phân loại hàng hóa để có chiến lược phân phối phù hợp."
+  },
+  {
+    "id": "place",
+    "parent": "mix",
+    "paths": {
+      "marketing": 3,
+      "business": 3,
+      "logistics": 2
+    },
+    "type": "Outpost",
+    "cluster": "The 4Ps Detail",
+    "title": "Phân phối (Place)",
+    "subtitle": "Distribution",
+    "icon": "truck",
+    "hexColor": "#6366F1",
+    "bentoSize": "Small",
+    "summary": "Kênh phân phối trực tiếp & gián tiếp, Logistics.",
+    "pGroup": null,
+    "sortingContext": "4PS",
+    "bias": {},
+    "4PS": "0.8",
+    "MKT": "0.75",
+    "LOG": "1.0",
+    "tags": [
+      "Distribution",
+      "Logistics",
+      "Supply Chain",
+      "Retail"
+    ],
+    "landmarks": [
+      "direct-channel",
+      "indirect-channel",
+      "omnichannel"
+    ],
+    "satellites": [
+      "inventory",
+      "warehousing"
+    ],
+    "crosslinks": [
+      "logistics",
+      "operations",
+      "sales"
+    ],
+    "resources": [],
+    "concepts": [
+      "Omni-channel",
+      "Supply Chain"
+    ],
+    "description": "Đưa sản phẩm đến tay người tiêu dùng đúng lúc, đúng chỗ."
+  },
+  {
+    "id": "positioning",
+    "parent": "stp",
+    "paths": {
+      "marketing": 3
+    },
+    "type": "Outpost",
+    "cluster": "Strategy Core",
+    "title": "Định vị (Positioning)",
+    "subtitle": "Position",
+    "icon": "map-marker-alt",
+    "hexColor": "#3B82F6",
+    "bentoSize": "Medium",
+    "summary": "Xác định vị trí của thương hiệu trong tâm trí khách hàng mục tiêu.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "MKT": "0.9",
+    "tags": [
+      "Positioning",
+      "Brand",
+      "Strategy"
+    ],
+    "landmarks": [
+      "usp",
+      "brand-archetypes",
+      "pod",
+      "pop",
+      "frame-of-reference"
+    ],
+    "satellites": [
+      "repositioning",
+      "perceptual-map"
+    ],
+    "crosslinks": [
+      "brand-identity",
+      "differentiation",
+      "brand-equity",
+      "value-proposition",
+      "usp"
+    ],
+    "description": "Tuyên bố định vị (Positioning Statement).\nBản đồ định vị (Perceptual Map).\nĐiểm khác biệt (POD) và Điểm tương đồng (POP)."
+  },
+  {
+    "id": "post-purchase",
+    "parent": "decision-process",
+    "paths": {
+      "marketing": 4,
+      "branding": 3
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "5. Hành vi Sau mua",
+    "subtitle": "Post",
+    "icon": "history",
+    "hexColor": "#F59E0B",
+    "bentoSize": "Small",
+    "summary": "Cảm nhận và hành động sau khi sử dụng sản phẩm.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Process",
+      "Retention"
+    ],
+    "landmarks": [
+      "satisfaction",
+      "dissonance"
+    ],
+    "satellites": [
+      "support",
+      "feedback"
+    ],
+    "crosslinks": [
+      "decision-process",
+      "retention",
+      "loyalty",
+      "cognitive-dissonance"
+    ],
+    "description": "Hài lòng -> Mua lại/Giới thiệu.\nKhông hài lòng -> Phàn nàn/Tẩy chay."
+  },
+  {
+    "id": "press-kit",
+    "parent": "media-relations",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Press Kit",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Press Kit trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "bios",
+      "fact-sheet",
+      "high-res-images"
+    ],
+    "satellites": [
+      "contact-info",
+      "recent-press"
+    ],
+    "crosslinks": [
+      "pr",
+      "media-relations",
+      "branding"
+    ],
+    "description": ""
+  },
+  {
+    "id": "press-release",
+    "parent": "public-relations",
+    "paths": {
+      "marketing": 4
+    },
+    "type": "Asteroid",
+    "cluster": "Promotion",
+    "title": "Thông cáo báo chí",
+    "subtitle": "News",
+    "icon": "file-alt",
+    "hexColor": "#6B7280",
+    "bentoSize": "Small",
+    "summary": "Văn bản chính thức gửi đến báo chí để công bố thông tin.",
+    "pGroup": null,
+    "sortingContext": "PROMO",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "PR",
+      "Content"
+    ],
+    "landmarks": [
+      "headline",
+      "dateline",
+      "body"
+    ],
+    "satellites": [
+      "newsworthiness",
+      "distribution-wire"
+    ],
+    "crosslinks": [
+      "media-relations",
+      "journalism",
+      "seo",
+      "copywriting-style"
+    ],
+    "description": "Cấu trúc: Tiêu đề, Dateline, Lead, Body, Boilerplate."
+  },
+  {
+    "id": "skimming",
+    "parent": "gia",
+    "paths": {
+      "marketing": 3
+    },
+    "type": "Outpost",
+    "cluster": "Strategy Core",
+    "title": "Hớt váng (Skimming)",
+    "subtitle": "High Price",
+    "icon": "level-up-alt",
+    "hexColor": "#10B981",
+    "bentoSize": "Small",
+    "summary": "Đặt giá cao ban đầu để thu lợi nhuận tối đa từ nhóm khách hàng tiên phong.",
+    "pGroup": null,
+    "sortingContext": "STRAT",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Pricing",
+      "Strategy"
+    ],
+    "landmarks": [
+      "high-initial-price",
+      "early-adopters"
+    ],
+    "satellites": [
+      "tech-products",
+      "luxury-goods"
+    ],
+    "crosslinks": [
+      "pricing-strategy",
+      "brand-image",
+      "demand-curve",
+      "innovation",
+      "technology"
+    ],
+    "description": "Thường áp dụng cho sản phẩm công nghệ mới ra mắt (iPhone)."
+  },
+  {
+    "id": "primary-colors",
+    "parent": "color-palette",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Primary Colors",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Primary Colors trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "dominant-color",
+      "accent-color"
+    ],
+    "satellites": [
+      "color-psychology",
+      "brand-recognition"
+    ],
+    "crosslinks": [
+      "color-palette",
+      "visual-identity",
+      "emotion"
+    ],
+    "description": ""
+  },
+  {
+    "id": "problem-recognition",
+    "parent": "decision-process",
+    "paths": {
+      "marketing": 4,
+      "customer": 2
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "1. Nhận biết Nhu cầu",
+    "subtitle": "Need",
+    "icon": "exclamation-circle",
+    "hexColor": "#F59E0B",
+    "bentoSize": "Small",
+    "summary": "Khách hàng nhận ra sự khác biệt giữa trạng thái hiện tại và mong muốn.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Process",
+      "Need"
+    ],
+    "landmarks": [
+      "needs",
+      "wants"
+    ],
+    "satellites": [
+      "triggers",
+      "gap-analysis"
+    ],
+    "crosslinks": [
+      "decision-process",
+      "pain-points",
+      "advertising\"g-stimuli"
+    ],
+    "description": "Kích thích nội tại (đói) hoặc ngoại tại (quảng cáo).\n```"
+  },
+  {
+    "id": "plc",
+    "parent": "san-pham",
+    "paths": {
+      "marketing": 3
+    },
+    "type": "Outpost",
+    "cluster": "Product",
+    "title": "Vòng đời Sản phẩm (PLC)",
+    "subtitle": "Lifecycle",
+    "icon": "recycle",
+    "hexColor": "#10B981",
+    "bentoSize": "Medium",
+    "summary": "4 giai đoạn phát triển của sản phẩm trên thị trường.",
+    "pGroup": null,
+    "sortingContext": "PROD",
+    "bias": {},
+    "MKT": "0.9",
+    "tags": [
+      "Product",
+      "Strategy"
+    ],
+    "landmarks": [
+      "introduction",
+      "growth",
+      "maturity",
+      "decline"
+    ],
+    "satellites": [
+      "adoption-curve",
+      "obsolescence"
+    ],
+    "crosslinks": [
+      "strategy",
+      "npd",
+      "cash-cow",
+      "bcg-matrix",
+      "innovation"
+    ],
+    "description": "1. Giới thiệu (Introduction)\n2. Tăng trưởng (Growth)\n3. Bão hòa (Maturity)\n4. Suy thoái (Decline)"
+  },
+  {
+    "id": "product-mix",
+    "parent": "san-pham",
+    "paths": {
+      "marketing": 3
+    },
+    "type": "Outpost",
+    "cluster": "Product",
+    "title": "Danh mục Sản phẩm (Mix)",
+    "subtitle": "Portfolio",
+    "icon": "layer-group",
+    "hexColor": "#3B82F6",
+    "bentoSize": "Small",
+    "summary": "Tập hợp tất cả các dòng sản phẩm mà doanh nghiệp kinh doanh.",
+    "pGroup": null,
+    "sortingContext": "PROD",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Product",
+      "Strategy"
+    ],
+    "landmarks": [
+      "product-line",
+      "product-width",
+      "product-depth"
+    ],
+    "satellites": [
+      "consistency",
+      "cannibalization"
+    ],
+    "crosslinks": [
+      "portfolio-management",
+      "brand-architecture",
+      "growth-strategy",
+      "brand-architecture",
+      "cross-selling"
+    ],
+    "description": "Chiều rộng (Width), Chiều dài (Length), Chiều sâu (Depth), Tính nhất quán (Consistency)."
+  },
+  {
+    "id": "promoters",
+    "parent": "nps",
+    "paths": {
+      "marketing": 5,
+      "branding": 4
+    },
+    "type": "Segment",
+    "cluster": "Customer & Brand",
+    "title": "Promoters",
+    "subtitle": "Score 9-10",
+    "icon": "grin-stars",
+    "hexColor": "#10B981",
+    "bentoSize": "Small",
+    "summary": "Khách hàng trung thành, sẵn sàng giới thiệu thương hiệu.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.9",
+    "tags": [
+      "Loyalty",
+      "Customer"
+    ],
+    "landmarks": [
+      "advocacy",
+      "referrals"
+    ],
+    "satellites": [
+      "ugc",
+      "testimonials"
+    ],
+    "crosslinks": [
+      "nps",
+      "loyalty",
+      "word-of-mouth"
+    ],
+    "description": ""
+  },
+  {
+    "id": "prototyping",
+    "parent": "ux-design",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Prototyping",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Prototyping trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "interactive-prototype",
+      "static-prototype"
+    ],
+    "satellites": [
+      "usability-testing",
+      "feedback"
+    ],
+    "crosslinks": [
+      "wireframing",
+      "ux-design",
+      "mvp"
+    ],
+    "description": ""
+  },
+  {
+    "id": "psychographic",
+    "parent": "market-segmentation",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Psychographic",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Psychographic trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "lifestyle",
+      "values",
+      "personality"
+    ],
+    "satellites": [
+      "interests",
+      "opinions"
+    ],
+    "crosslinks": [
+      "segmentation",
+      "behavioral",
+      "motivation"
+    ],
+    "description": ""
+  },
+  {
+    "id": "psychological-pricing",
+    "parent": "gia",
+    "paths": {
+      "marketing": 3
+    },
+    "type": "Outpost",
+    "cluster": "Strategy Core",
+    "title": "Định giá Tâm lý",
+    "subtitle": ".99",
+    "icon": "brain",
+    "hexColor": "#8B5CF6",
+    "bentoSize": "Small",
+    "summary": "Sử dụng tâm lý học để làm cho giá cả có vẻ hấp dẫn hơn.",
+    "pGroup": null,
+    "sortingContext": "STRAT",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Pricing",
+      "Psychology"
+    ],
+    "landmarks": [
+      "charm-pricing",
+      "prestige-pricing"
+    ],
+    "satellites": [
+      "perception",
+      "anchoring"
+    ],
+    "crosslinks": [
+      "neuromarketing",
+      "consumer-behavior",
+      "sales",
+      "perception",
+      "neuromarketing"
+    ],
+    "description": "Ví dụ: $9.99 thay vì $10.00. Hiệu ứng mỏ neo."
+  },
+  {
+    "id": "public-relations",
+    "parent": "chieu-thi",
+    "paths": {
+      "marketing": 3
+    },
+    "type": "Outpost",
+    "cluster": "Promotion",
+    "title": "Quan hệ công chúng (PR)",
+    "subtitle": "Reputation",
+    "icon": "bullhorn",
+    "hexColor": "#8B5CF6",
+    "bentoSize": "Medium",
+    "summary": "Xây dựng và duy trì hình ảnh tích cực với công chúng.",
+    "pGroup": null,
+    "sortingContext": "PROMO",
+    "bias": {},
+    "MKT": "0.9",
+    "tags": [
+      "Promotion",
+      "PR"
+    ],
+    "landmarks": [
+      "media-relations",
+      "crisis-management",
+      "events"
+    ],
+    "satellites": [
+      "reputation",
+      "trust"
+    ],
+    "crosslinks": [
+      "brand-image",
+      "storytelling",
+      "stakeholders",
+      "brand-equity",
+      "corporate-culture"
+    ],
+    "description": "Không trả phí trực tiếp cho media (Earned Media).\nĐộ tin cậy cao hơn quảng cáo.\n```"
+  },
+  {
+    "id": "purchase-decision",
+    "parent": "decision-process",
+    "paths": {
+      "marketing": 4,
+      "customer": 2
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "4. Quyết định Mua",
+    "subtitle": "Buy",
+    "icon": "shopping-cart",
+    "hexColor": "#F59E0B",
+    "bentoSize": "Small",
+    "summary": "Hành động mua hàng thực tế.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Process",
+      "Sales"
+    ],
+    "landmarks": [
+      "intent",
+      "transaction"
+    ],
+    "satellites": [
+      "checkout",
+      "payment-methods"
+    ],
+    "crosslinks": [
+      "decision-process",
+      "conversion",
+      "sales\"t"
+    ],
+    "description": "Ý định mua -> Thái độ người khác/Yếu tố bất ngờ -> Quyết định."
+  },
+  {
+    "id": "quality-score",
+    "parent": "sem-ppc",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Quality Score",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Quality Score trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "ctr",
+      "ad-relevance",
+      "landing-page-experience"
+    ],
+    "satellites": [
+      "optimization",
+      "ad-copy"
+    ],
+    "crosslinks": [
+      "google-ads",
+      "cpc",
+      "conversion-rate"
+    ],
+    "description": ""
+  },
+  {
+    "id": "quan-tri",
+    "parent": null,
+    "paths": {
+      "marketing": 1,
+      "business": 2
+    },
+    "type": "concept",
+    "cluster": "Strategy Core",
+    "title": "Quản trị Marketing",
+    "subtitle": "Master Plan",
+    "icon": "briefcase",
+    "hexColor": "#EF4444",
+    "bentoSize": "Large",
+    "summary": "Tổng quan quy trình quản trị và điều phối hoạt động Marketing toàn hệ thống.",
+    "pGroup": null,
+    "sortingContext": "ROOT",
+    "bias": {},
+    "MKT": "1.0",
+    "BIZ": "0.8",
+    "tags": [
+      "Strategy",
+      "Management",
+      "Leadership",
+      "Planning"
+    ],
+    "landmarks": [
+      "stp",
+      "mix",
+      "brand"
+    ],
+    "satellites": [
+      "digital",
+      "behavior"
+    ],
+    "crosslinks": [
+      "finance",
+      "operations",
+      "sales"
+    ],
+    "resources": [
+      "name: \"Sách: Quản trị Marketing (Philip Kotler)\""
+    ],
+    "concepts": [
+      "R.A.C.E Framework",
+      "Marketing Audit",
+      "ROI Marketing"
+    ],
+    "description": "Trung tâm điều hành mọi hoạt động Marketing. Nơi tập trung các quyết định cấp cao về ngân sách và định hướng chiến lược dài hạn."
+  },
+  {
+    "id": "recognition-program",
+    "parent": "employee-engagement",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Recognition Program",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Recognition Program trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "awards",
+      "bonuses",
+      "public-praise"
+    ],
+    "satellites": [
+      "motivation",
+      "retention"
+    ],
+    "crosslinks": [
+      "internal-marketing",
+      "culture",
+      "hr"
+    ],
+    "description": ""
+  },
+  {
+    "id": "reference-groups",
+    "parent": "culture",
+    "paths": {
+      "marketing": 4,
+      "branding": 3
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "Nhóm Tham khảo",
+    "subtitle": "Group",
+    "icon": "users-cog",
+    "hexColor": "#10B981",
+    "bentoSize": "Small",
+    "summary": "Các nhóm ảnh hưởng đến thái độ và hành vi của cá nhân.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Social",
+      "Influence"
+    ],
+    "landmarks": [
+      "membership-groups",
+      "aspirational-groups",
+      "dissociative-groups"
+    ],
+    "satellites": [
+      "opinion-leaders",
+      "word-of-mouth"
+    ],
+    "crosslinks": [
+      "social-proof",
+      "influence",
+      "conformity\"r-marketing",
+      "word-of-mouth"
+    ],
+    "description": "Gia đình, bạn bè, đồng nghiệp, thần tượng."
+  },
+  {
+    "id": "retargeting",
+    "parent": "sem-ppc",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Retargeting",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Retargeting trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "pixel-tracking",
+      "audience-segmentation"
+    ],
+    "satellites": [
+      "frequency-capping",
+      "dynamic-ads"
+    ],
+    "crosslinks": [
+      "conversion-funnel",
+      "customer-journey",
+      "personalization"
+    ],
+    "description": ""
+  },
+  {
+    "id": "retention-strategies",
+    "parent": "churn-rate",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Retention Strategies",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Retention Strategies trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "onboarding",
+      "personalization",
+      "support"
+    ],
+    "satellites": [
+      "win-back-campaigns",
+      "gamification"
+    ],
+    "crosslinks": [
+      "churn-reduction",
+      "clv",
+      "relationship-marketing"
+    ],
+    "description": ""
+  },
+  {
+    "id": "risk-assessment",
+    "parent": "crisis-management",
+    "paths": {
+      "marketing": 5
+    },
+    "type": "Step",
+    "cluster": "The 4Ps Detail",
+    "title": "Risk Assessment",
+    "subtitle": "Audit",
+    "icon": "clipboard-check",
+    "hexColor": "#6366F1",
+    "bentoSize": "Small",
+    "summary": "Đánh giá và phân loại các rủi ro tiềm ẩn.",
+    "pGroup": null,
+    "sortingContext": "4PS",
+    "bias": {},
+    "4PS": "0.8",
+    "tags": [
+      "Risk",
+      "Audit"
+    ],
+    "landmarks": [
+      "risk-matrix"
+    ],
+    "satellites": [
+      "response-plan"
+    ],
+    "crosslinks": [
+      "compliance"
+    ],
+    "description": ""
+  },
+  {
+    "id": "risk-matrix",
+    "parent": "risk-assessment",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Tool",
+    "cluster": "The 4Ps Detail",
+    "title": "Risk Matrix",
+    "subtitle": "Grid",
+    "icon": "th",
+    "hexColor": "#6366F1",
+    "bentoSize": "Small",
+    "summary": "Ma trận đánh giá mức độ nghiêm trọng và khả năng xảy ra của rủi ro.",
+    "pGroup": null,
+    "sortingContext": "4PS",
+    "bias": {},
+    "4PS": "0.8",
+    "tags": [
+      "Tool",
+      "Risk"
+    ],
+    "landmarks": [
+      "probability",
+      "impact"
+    ],
+    "satellites": [
+      "mitigation",
+      "contingency"
+    ],
+    "crosslinks": [
+      "project-management",
+      "swot",
+      "decision-making"
+    ],
+    "description": ""
+  },
+  {
+    "id": "rituals",
+    "parent": "culture",
+    "paths": {
+      "branding": 3,
+      "business": 3
+    },
+    "type": "Concept",
+    "cluster": "Customer & Brand",
+    "title": "Nghi thức (Rituals)",
+    "subtitle": "Symbolic Actions",
+    "icon": "candles",
+    "hexColor": "#8B5CF6",
+    "bentoSize": "Small",
+    "summary": "Các hoạt động mang tính biểu tượng và lặp lại trong văn hóa.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.7",
+    "tags": [
+      "Culture",
+      "Behavior"
+    ],
+    "landmarks": [
+      "values",
+      "norms"
+    ],
+    "satellites": [
+      "traditions",
+      "ceremonies"
+    ],
+    "crosslinks": [
+      "consumption-rituals",
+      "brand-rituals"
+    ],
+    "description": "Nghi thức, nghi lễ, truyền thống, hoạt động biểu tượng."
+  },
+  {
+    "id": "sem-ppc",
+    "parent": "digital",
+    "paths": {
+      "marketing": 3,
+      "digital": 2
+    },
+    "type": "Outpost",
+    "cluster": "Digital Tactics",
+    "title": "SEM & PPC",
+    "subtitle": "Paid Search",
+    "icon": "search",
+    "hexColor": "#0EA5E9",
+    "bentoSize": "Small",
+    "summary": "Google Ads, Đấu thầu từ khóa, Tối ưu chuyển đổi.",
+    "pGroup": null,
+    "sortingContext": "DIG",
+    "bias": {},
+    "DIG": "0.8",
+    "MKT": "0.7",
+    "tags": [
+      "SEM",
+      "PPC",
+      "Ads",
+      "Google"
+    ],
+    "landmarks": [
+      "facebook-ads",
+      "quality-score",
+      "retargeting",
+      "google-ads",
+      "keyword-bidding"
+    ],
+    "satellites": [
+      "landing-page",
+      "conversion-rate"
+    ],
+    "crosslinks": [
+      "seo",
+      "analytics"
+    ],
+    "description": ""
+  },
+  {
+    "id": "seo",
+    "parent": "digital",
+    "paths": {
+      "marketing": 3,
+      "tech": 3,
+      "digital": 2
+    },
+    "type": "Outpost",
+    "cluster": "Digital Tactics",
+    "title": "SEO",
+    "subtitle": "Organic Growth",
+    "icon": "chart-line",
+    "hexColor": "#84CC16",
+    "bentoSize": "Small",
+    "summary": "On-page, Off-page, Technical SEO.",
+    "pGroup": null,
+    "sortingContext": "DIG",
+    "bias": {},
+    "DIG": "0.95",
+    "MKT": "0.8",
+    "tags": [
+      "SEO",
+      "Search",
+      "Organic",
+      "Google"
+    ],
+    "landmarks": [
+      "off-page-seo",
+      "on-page-seo",
+      "on-page",
+      "off-page",
+      "technical-seo"
+    ],
+    "satellites": [
+      "keyword-research",
+      "link-building"
+    ],
+    "crosslinks": [
+      "web-development",
+      "content"
+    ],
+    "resources": [],
+    "concepts": [
+      "Keywords",
+      "Backlinks"
+    ],
+    "description": "Lên top Google bền vững không trả phí."
+  },
+  {
+    "id": "sales-pipeline",
+    "parent": "crm",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Sales Pipeline",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Sales Pipeline trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "prospecting",
+      "qualification",
+      "closing"
+    ],
+    "satellites": [
+      "conversion-rates",
+      "forecasting"
+    ],
+    "crosslinks": [
+      "sales",
+      "lead-management",
+      "crm"
+    ],
+    "description": ""
+  },
+  {
+    "id": "sales-promotion",
+    "parent": "chieu-thi",
+    "paths": {
+      "marketing": 3
+    },
+    "type": "Outpost",
+    "cluster": "Promotion",
+    "title": "Khuyến mãi (Sales Promotion)",
+    "subtitle": "Incentive",
+    "icon": "tags",
+    "hexColor": "#EF4444",
+    "bentoSize": "Small",
+    "summary": "Các biện pháp kích thích ngắn hạn để thúc đẩy mua hàng.",
+    "pGroup": null,
+    "sortingContext": "PROMO",
+    "bias": {},
+    "MKT": "0.9",
+    "tags": [
+      "Promotion",
+      "Sales"
+    ],
+    "landmarks": [
+      "discounts",
+      "coupons",
+      "samples"
+    ],
+    "satellites": [
+      "urgency",
+      "short-term-sales"
+    ],
+    "crosslinks": [
+      "pricing",
+      "conversion",
+      "loyalty",
+      "pricing",
+      "inventory"
+    ],
+    "description": "Giảm giá, Quà tặng, Cuộc thi, Voucher.\nMục tiêu: Tăng doanh số ngắn hạn, xả hàng tồn."
+  },
+  {
+    "id": "product",
+    "parent": "mix",
+    "paths": {
+      "marketing": 3,
+      "business": 3,
+      "product": 1
+    },
+    "type": "Outpost",
+    "cluster": "The 4Ps Detail",
+    "title": "Sản phẩm (Product)",
+    "subtitle": "Core Value",
+    "icon": "box-open",
+    "hexColor": "#EAB308",
+    "bentoSize": "Large",
+    "summary": "Vòng đời sản phẩm (PLC), phát triển SP mới (NPD).",
+    "pGroup": null,
+    "sortingContext": "4PS",
+    "bias": {},
+    "4PS": "1.0",
+    "MKT": "0.9",
+    "PROD": "1.0",
+    "tags": [
+      "Product",
+      "PLC",
+      "Innovation",
+      "R&D"
+    ],
+    "landmarks": [
+      "plc",
+      "npd",
+      "product-mix"
+    ],
+    "satellites": [
+      "packaging",
+      "labeling"
+    ],
+    "crosslinks": [
+      "manufacturing",
+      "quality-control"
+    ],
+    "resources": [],
+    "concepts": [
+      "Product Lifecycle",
+      "MVP"
+    ],
+    "description": "Chiến lược tạo ra sản phẩm đáp ứng nhu cầu thị trường."
+  },
+  {
+    "id": "sans-serif-fonts",
+    "parent": "typography",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Sans-Serif Fonts",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Sans-Serif Fonts trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "geometric-sans",
+      "humanist-sans"
+    ],
+    "satellites": [
+      "modernity",
+      "clarity"
+    ],
+    "crosslinks": [
+      "typography",
+      "tech-brands",
+      "minimalism"
+    ],
+    "description": ""
+  },
+  {
+    "id": "scale",
+    "parent": "visual-hierarchy",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Scale",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Scale trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "economies-of-scale",
+      "market-expansion"
+    ],
+    "satellites": [
+      "efficiency",
+      "growth"
+    ],
+    "crosslinks": [
+      "strategy",
+      "operations",
+      "growth-hacking"
+    ],
+    "description": ""
+  },
+  {
+    "id": "secondary-colors",
+    "parent": "color-palette",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Secondary Colors",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Secondary Colors trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "supporting-colors",
+      "neutrals"
+    ],
+    "satellites": [
+      "backgrounds",
+      "ui-elements"
+    ],
+    "crosslinks": [
+      "color-palette",
+      "visual-hierarchy",
+      "contrast"
+    ],
+    "description": ""
+  },
+  {
+    "id": "segmentation",
+    "parent": "email-marketing",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Segmentation",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Segmentation trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "demographic-segmentation",
+      "psychographic-segmentation",
+      "behavioral-segmentation",
+      "geographic-segmentation"
+    ],
+    "satellites": [
+      "market-segment",
+      "target-audience"
+    ],
+    "crosslinks": [
+      "targeting",
+      "positioning",
+      "persona"
+    ],
+    "description": ""
+  },
+  {
+    "id": "selective-attention",
+    "parent": "perception",
+    "paths": {
+      "marketing": 4,
+      "branding": 3
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "Sự chú ý có chọn lọc",
+    "subtitle": "Attention",
+    "icon": "eye-slash",
+    "hexColor": "#3B82F6",
+    "bentoSize": "Small",
+    "summary": "Sàng lọc thông tin để tập trung vào những gì quan trọng.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Psychology",
+      "Attention"
+    ],
+    "landmarks": [
+      "salience",
+      "relevance"
+    ],
+    "satellites": [
+      "banner-blindness",
+      "cocktail-party-effect"
+    ],
+    "crosslinks": [
+      "perception",
+      "advertising",
+      "ux-design",
+      "contrast"
+    ],
+    "description": "Bộ não bỏ qua hàng ngàn quảng cáo mỗi ngày."
+  },
+  {
+    "id": "selective-distortion",
+    "parent": "perception",
+    "paths": {
+      "marketing": 4,
+      "branding": 3
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "Sự bóp méo có chọn lọc",
+    "subtitle": "Distortion",
+    "icon": "random",
+    "hexColor": "#3B82F6",
+    "bentoSize": "Small",
+    "summary": "Giải thích thông tin theo cách ủng hộ niềm tin có sẵn.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Psychology",
+      "Bias"
+    ],
+    "landmarks": [
+      "confirmation-bias",
+      "halo-effect"
+    ],
+    "satellites": [
+      "brand-loyalty",
+      "preconceptions"
+    ],
+    "crosslinks": [
+      "perception",
+      "brand-image",
+      "pr",
+      "loyalty"
+    ],
+    "description": "Khách hàng trung thành thường bỏ qua tin xấu về thương hiệu.\n```"
+  },
+  {
+    "id": "selective-retention",
+    "parent": "perception",
+    "paths": {
+      "marketing": 4,
+      "branding": 3
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "Sự ghi nhớ có chọn lọc",
+    "subtitle": "Memory",
+    "icon": "memory",
+    "hexColor": "#3B82F6",
+    "bentoSize": "Small",
+    "summary": "Chỉ nhớ những điểm tốt của thương hiệu mình thích.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Psychology",
+      "Memory"
+    ],
+    "landmarks": [
+      "primacy-effect",
+      "recency-effect"
+    ],
+    "satellites": [
+      "repetition",
+      "mnemonics"
+    ],
+    "crosslinks": [
+      "perception",
+      "branding",
+      "memory\"tioning"
+    ],
+    "description": "Quên đi điểm tốt của đối thủ."
+  },
+  {
+    "id": "serif-fonts",
+    "parent": "typography",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Serif Fonts",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Serif Fonts trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "traditional-serif",
+      "modern-serif",
+      "slab-serif"
+    ],
+    "satellites": [
+      "elegance",
+      "trustworthiness"
+    ],
+    "crosslinks": [
+      "typography",
+      "brand-personality",
+      "luxury-brands"
+    ],
+    "description": ""
+  },
+  {
+    "id": "shopping",
+    "parent": "phan-loai-hang-hoa",
+    "paths": {
+      "marketing": 3
+    },
+    "type": "Outpost",
+    "cluster": "Product",
+    "title": "Hàng Mua sắm (Shopping)",
+    "subtitle": "Compare",
+    "icon": "tshirt",
+    "hexColor": "#F59E0B",
+    "bentoSize": "Small",
+    "summary": "Hàng hóa có sự so sánh về giá, chất lượng, kiểu dáng.",
+    "pGroup": null,
+    "sortingContext": "PROD",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Product",
+      "Retail"
+    ],
+    "landmarks": [
+      "homogeneous",
+      "heterogeneous"
+    ],
+    "satellites": [
+      "comparison",
+      "quality"
+    ],
+    "crosslinks": [
+      "distribution",
+      "retail",
+      "sales-service",
+      "sales-promotion"
+    ],
+    "description": "Ví dụ: Quần áo, đồ nội thất, thiết bị điện tử.\nChiến lược: Nhấn mạnh sự khác biệt, bán hàng cá nhân.\n```"
+  },
+  {
+    "id": "social-class",
+    "parent": "culture",
+    "paths": {
+      "marketing": 4,
+      "branding": 3,
+      "digital": 3
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "Giai tầng Xã hội",
+    "subtitle": "Class",
+    "icon": "layer-group",
+    "hexColor": "#10B981",
+    "bentoSize": "Small",
+    "summary": "Sự phân chia thứ bậc trong xã hội.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Culture",
+      "Social"
+    ],
+    "landmarks": [
+      "upper-class",
+      "middle-class",
+      "working-class"
+    ],
+    "satellites": [
+      "status-symbols",
+      "spending-habits"
+    ],
+    "crosslinks": [
+      "demographics",
+      "lifestyle",
+      "luxury-marketing"
+    ],
+    "description": "Thượng lưu, Trung lưu, Bình dân."
+  },
+  {
+    "id": "social",
+    "parent": "digital",
+    "paths": {
+      "marketing": 3,
+      "media": 2,
+      "digital": 2
+    },
+    "type": "Outpost",
+    "cluster": "Digital Tactics",
+    "title": "Social Media",
+    "subtitle": "Community",
+    "icon": "hashtag",
+    "hexColor": "#EC4899",
+    "bentoSize": "Small",
+    "summary": "Facebook, TikTok, LinkedIn & Viral Marketing.",
+    "pGroup": null,
+    "sortingContext": "DIG",
+    "bias": {},
+    "DIG": "0.85",
+    "MKT": "0.8",
+    "tags": [
+      "Social",
+      "Community",
+      "Engagement",
+      "Viral"
+    ],
+    "landmarks": [
+      "facebook",
+      "tiktok",
+      "linkedin"
+    ],
+    "satellites": [
+      "influencer-marketing",
+      "community-management"
+    ],
+    "crosslinks": [
+      "pr",
+      "customer-service"
+    ],
+    "resources": [],
+    "concepts": [
+      "Engagement",
+      "Viral"
+    ],
+    "description": ""
+  },
+  {
+    "id": "specialty",
+    "parent": "phan-loai-hang-hoa",
+    "paths": {
+      "marketing": 3
+    },
+    "type": "Outpost",
+    "cluster": "Product",
+    "title": "Hàng Đặc biệt (Specialty)",
+    "subtitle": "Luxury",
+    "icon": "gem",
+    "hexColor": "#EF4444",
+    "bentoSize": "Small",
+    "summary": "Hàng hóa độc đáo, thương hiệu mạnh, khách hàng chịu chi.",
+    "pGroup": null,
+    "sortingContext": "PROD",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Product",
+      "Luxury"
+    ],
+    "landmarks": [
+      "unique-characteristics",
+      "brand-identification"
+    ],
+    "satellites": [
+      "exclusive-distribution",
+      "high-involvement"
+    ],
+    "crosslinks": [
+      "luxury-marketing",
+      "brand-loyalty",
+      "niche"
+    ],
+    "description": "Ví dụ: Xe sang, đồng hồ cao cấp, thiết bị chuyên dụng.\nChiến lược: Phân phối độc quyền, giá cao."
+  },
+  {
+    "id": "storytelling",
+    "parent": "brand",
+    "paths": {
+      "marketing": 3,
+      "creative": 3,
+      "branding": 2
+    },
+    "type": "Outpost",
+    "cluster": "Customer & Brand",
+    "title": "Storytelling",
+    "subtitle": "Narrative",
+    "icon": "book-open",
+    "hexColor": "#F59E0B",
+    "bentoSize": "Small",
+    "summary": "Kể chuyện thương hiệu để kết nối cảm xúc.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.8",
+    "tags": [
+      "Story",
+      "Content"
+    ],
+    "landmarks": [
+      "heros-journey",
+      "brand-archetype",
+      "brand-voice"
+    ],
+    "satellites": [
+      "content",
+      "brand-identity"
+    ],
+    "crosslinks": [
+      "writing"
+    ],
+    "description": ""
+  },
+  {
+    "id": "subculture",
+    "parent": "culture",
+    "paths": {
+      "marketing": 4,
+      "branding": 3,
+      "business": 3
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "Nhánh Văn hóa",
+    "subtitle": "Subculture",
+    "icon": "users",
+    "hexColor": "#10B981",
+    "bentoSize": "Small",
+    "summary": "Nhóm người có hệ thống giá trị chung dựa trên kinh nghiệm sống.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Culture",
+      "Social"
+    ],
+    "landmarks": [
+      "ethnic-subcultures",
+      "age-subcultures",
+      "interest-based-subcultures"
+    ],
+    "satellites": [
+      "tribal-marketing",
+      "shared-values"
+    ],
+    "crosslinks": [
+      "culture",
+      "niche-marketing",
+      "community",
+      "community"
+    ],
+    "description": "Dân tộc, tôn giáo, vùng miền, sở thích (Gen Z, Gamer)."
+  },
+  {
+    "id": "surveys",
+    "parent": "customer-satisfaction",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Surveys",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Surveys trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "quantitative-surveys",
+      "qualitative-surveys"
+    ],
+    "satellites": [
+      "response-rate",
+      "incentives"
+    ],
+    "crosslinks": [
+      "market-research",
+      "customer-feedback",
+      "data-analysis"
+    ],
+    "description": ""
+  },
+  {
+    "id": "sustainable-packaging",
+    "parent": "packaging-design",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Sustainable Packaging",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Sustainable Packaging trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "recyclable",
+      "biodegradable",
+      "reusable"
+    ],
+    "satellites": [
+      "eco-friendly",
+      "minimalism"
+    ],
+    "crosslinks": [
+      "packaging-design",
+      "sustainability",
+      "brand-values"
+    ],
+    "description": ""
+  },
+  {
+    "id": "target-bullseye",
+    "parent": "pictorial-mark",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Target Bullseye",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Target Bullseye trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "core-target",
+      "secondary-target"
+    ],
+    "satellites": [
+      "reach",
+      "focus"
+    ],
+    "crosslinks": [
+      "targeting",
+      "traction",
+      "growth-hacking"
+    ],
+    "description": ""
+  },
+  {
+    "id": "targeting",
+    "parent": "stp",
+    "paths": {
+      "marketing": 3
+    },
+    "type": "Outpost",
+    "cluster": "Strategy Core",
+    "title": "Lựa chọn Mục tiêu (Targeting)",
+    "subtitle": "Target",
+    "icon": "bullseye",
+    "hexColor": "#EF4444",
+    "bentoSize": "Medium",
+    "summary": "Đánh giá và lựa chọn phân khúc thị trường hấp dẫn nhất.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "MKT": "0.9",
+    "tags": [
+      "Targeting",
+      "Strategy",
+      "Market"
+    ],
+    "landmarks": [
+      "niche-marketing",
+      "mass-marketing",
+      "market-size",
+      "growth-potential",
+      "market-attractiveness",
+      "competitive-advantage"
+    ],
+    "satellites": [
+      "profitability",
+      "accessibility"
+    ],
+    "crosslinks": [
+      "segmentation",
+      "persona",
+      "positioning",
+      "competitor-analysis"
+    ],
+    "description": "Đánh giá sức hấp dẫn của phân khúc: Quy mô, Tăng trưởng, Cạnh tranh.\nChiến lược: Tập trung (Niche), Đa phân khúc, Bao phủ thị trường."
+  },
+  {
+    "id": "team-building",
+    "parent": "employee-engagement",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Team Building",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Team Building trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "collaboration",
+      "trust",
+      "communication"
+    ],
+    "satellites": [
+      "activities",
+      "morale"
+    ],
+    "crosslinks": [
+      "culture",
+      "leadership",
+      "hr"
+    ],
+    "description": ""
+  },
+  {
+    "id": "technical-seo",
+    "parent": "seo",
+    "paths": {
+      "marketing": 6,
+      "digital": 4
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Technical SEO",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Technical SEO trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "site-speed",
+      "mobile-friendliness",
+      "crawlability"
+    ],
+    "satellites": [
+      "xml-sitemap",
+      "robots-txt"
+    ],
+    "crosslinks": [
+      "web-development",
+      "ux",
+      "schema-markup"
+    ],
+    "description": ""
+  },
+  {
+    "id": "the-caregiver",
+    "parent": "brand-archetype",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "The Caregiver",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về The Caregiver trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "service",
+      "protection"
+    ],
+    "satellites": [
+      "johnson-and-johnson",
+      "unicef"
+    ],
+    "crosslinks": [
+      "brand-personality",
+      "empathy",
+      "altruism"
+    ],
+    "description": ""
+  },
+  {
+    "id": "the-creator",
+    "parent": "brand-archetype",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "The Creator",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về The Creator trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "innovation",
+      "imagination"
+    ],
+    "satellites": [
+      "lego",
+      "adobe"
+    ],
+    "crosslinks": [
+      "brand-personality",
+      "design",
+      "self-expression"
+    ],
+    "description": ""
+  },
+  {
+    "id": "the-everyman",
+    "parent": "brand-archetype",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "The Everyman",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về The Everyman trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "belonging",
+      "connection"
+    ],
+    "satellites": [
+      "ikea",
+      "gap"
+    ],
+    "crosslinks": [
+      "brand-personality",
+      "relatability",
+      "community"
+    ],
+    "description": ""
+  },
+  {
+    "id": "the-explorer",
+    "parent": "brand-archetype",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "The Explorer",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về The Explorer trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "freedom",
+      "discovery"
+    ],
+    "satellites": [
+      "jeep",
+      "north-face"
+    ],
+    "crosslinks": [
+      "brand-personality",
+      "adventure",
+      "autonomy"
+    ],
+    "description": ""
+  },
+  {
+    "id": "the-hero",
+    "parent": "brand-archetype",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "The Hero",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về The Hero trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "courage",
+      "mastery"
+    ],
+    "satellites": [
+      "nike",
+      "bmw"
+    ],
+    "crosslinks": [
+      "brand-personality",
+      "storytelling",
+      "empowerment"
+    ],
+    "description": ""
+  },
+  {
+    "id": "the-innocent",
+    "parent": "brand-archetype",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "The Innocent",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về The Innocent trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "purity",
+      "optimism"
+    ],
+    "satellites": [
+      "dove",
+      "coca-cola"
+    ],
+    "crosslinks": [
+      "brand-personality",
+      "simplicity",
+      "happiness"
+    ],
+    "description": ""
+  },
+  {
+    "id": "the-jester",
+    "parent": "brand-archetype",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "The Jester",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về The Jester trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "humor",
+      "play"
+    ],
+    "satellites": [
+      "m-and-m",
+      "old-spice"
+    ],
+    "crosslinks": [
+      "brand-personality",
+      "entertainment",
+      "joy"
+    ],
+    "description": ""
+  },
+  {
+    "id": "the-lover",
+    "parent": "brand-archetype",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "The Lover",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về The Lover trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "intimacy",
+      "passion"
+    ],
+    "satellites": [
+      "chanel",
+      "victorias-secret"
+    ],
+    "crosslinks": [
+      "brand-personality",
+      "sensuality",
+      "emotion"
+    ],
+    "description": ""
+  },
+  {
+    "id": "the-magician",
+    "parent": "brand-archetype",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "The Magician",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về The Magician trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "transformation",
+      "vision"
+    ],
+    "satellites": [
+      "disney",
+      "tesla"
+    ],
+    "crosslinks": [
+      "brand-personality",
+      "wonder",
+      "innovation"
+    ],
+    "description": ""
+  },
+  {
+    "id": "the-outlaw",
+    "parent": "brand-archetype",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "The Outlaw",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về The Outlaw trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "rebellion",
+      "revolution"
+    ],
+    "satellites": [
+      "harley-davidson",
+      "virgin"
+    ],
+    "crosslinks": [
+      "brand-personality",
+      "disruption",
+      "freedom"
+    ],
+    "description": ""
+  },
+  {
+    "id": "the-ruler",
+    "parent": "brand-archetype",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "The Ruler",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về The Ruler trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "control",
+      "leadership"
+    ],
+    "satellites": [
+      "mercedes-benz",
+      "rolex"
+    ],
+    "crosslinks": [
+      "brand-personality",
+      "luxury",
+      "status"
+    ],
+    "description": ""
+  },
+  {
+    "id": "the-sage",
+    "parent": "brand-archetype",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "The Sage",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về The Sage trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "wisdom",
+      "truth"
+    ],
+    "satellites": [
+      "google",
+      "bbc"
+    ],
+    "crosslinks": [
+      "brand-personality",
+      "expertise",
+      "information"
+    ],
+    "description": ""
+  },
+  {
+    "id": "brand",
+    "parent": "quan-tri",
+    "paths": {
+      "marketing": 2,
+      "business": 3
+    },
+    "type": "Sector Hub",
+    "cluster": "Customer & Brand",
+    "title": "Thương hiệu",
+    "subtitle": "Identity",
+    "icon": "fingerprint",
+    "hexColor": "#F43F5E",
+    "bentoSize": "Wide",
+    "summary": "Tài sản thương hiệu, nhận diện.",
+    "pGroup": 1,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "MKT": "0.9",
+    "BIZ": "0.85",
+    "tags": [
+      "Brand",
+      "Identity",
+      "Equity",
+      "Lovemark"
+    ],
+    "landmarks": [
+      "brand-identity",
+      "brand-equity",
+      "brand-loyalty"
+    ],
+    "satellites": [
+      "design",
+      "storytelling"
+    ],
+    "crosslinks": [
+      "pr",
+      "corporate-culture"
+    ],
+    "resources": [],
+    "concepts": [
+      "Brand Key",
+      "Visual Identity"
+    ],
+    "description": "Xây dựng Lovemark và Brand Equity."
+  },
+  {
+    "id": "tiktok-trends",
+    "parent": "social-media",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "TikTok Trends",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về TikTok Trends trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "challenges",
+      "sounds",
+      "duets"
+    ],
+    "satellites": [
+      "virality",
+      "ugc"
+    ],
+    "crosslinks": [
+      "video-marketing",
+      "gen-z",
+      "entertainment"
+    ],
+    "description": ""
+  },
+  {
+    "id": "tone-of-voice",
+    "parent": "brand-voice",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Tone of Voice",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Tone of Voice trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "formal",
+      "casual",
+      "humorous"
+    ],
+    "satellites": [
+      "consistency",
+      "guidelines"
+    ],
+    "crosslinks": [
+      "brand-personality",
+      "communication",
+      "audience"
+    ],
+    "description": ""
+  },
+  {
+    "id": "top-of-mind",
+    "parent": "brand-awareness",
+    "paths": {
+      "marketing": 5,
+      "branding": 4
+    },
+    "type": "Metric",
+    "cluster": "Customer & Brand",
+    "title": "Top of Mind",
+    "subtitle": "First Recall",
+    "icon": "lightbulb",
+    "hexColor": "#F43F5E",
+    "bentoSize": "Small",
+    "summary": "Thương hiệu đầu tiên khách hàng nghĩ đến trong danh mục.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.95",
+    "tags": [
+      "Metric",
+      "Recall"
+    ],
+    "landmarks": [
+      "awareness",
+      "recall"
+    ],
+    "satellites": [
+      "salience",
+      "category-entry-points"
+    ],
+    "crosslinks": [
+      "brand-awareness",
+      "positioning",
+      "advertising"
+    ],
+    "description": ""
+  },
+  {
+    "id": "town-hall-meetings",
+    "parent": "internal-comms",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Town Hall Meetings",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Town Hall Meetings trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "transparency",
+      "alignment",
+      "q-and-a"
+    ],
+    "satellites": [
+      "updates",
+      "recognition"
+    ],
+    "crosslinks": [
+      "internal-comms",
+      "leadership",
+      "culture"
+    ],
+    "description": ""
+  },
+  {
+    "id": "twitter-bird",
+    "parent": "pictorial-mark",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Twitter Bird",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Twitter Bird trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "real-time",
+      "hashtags",
+      "threads"
+    ],
+    "satellites": [
+      "customer-service",
+      "news"
+    ],
+    "crosslinks": [
+      "pr",
+      "conversation",
+      "trending"
+    ],
+    "description": ""
+  },
+  {
+    "id": "typography",
+    "parent": "brand-identity",
+    "paths": {
+      "marketing": 4,
+      "branding": 4
+    },
+    "type": "Asteroid",
+    "cluster": "Brand",
+    "title": "Typography",
+    "subtitle": "Font",
+    "icon": "font",
+    "hexColor": "#F43F5E",
+    "bentoSize": "Small",
+    "summary": "Hệ thống phông chữ của thương hiệu.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Brand",
+      "Design"
+    ],
+    "landmarks": [
+      "serif-fonts",
+      "sans-serif-fonts",
+      "display-fonts"
+    ],
+    "satellites": [
+      "readability",
+      "hierarchy"
+    ],
+    "crosslinks": [
+      "brand-voice",
+      "visual-identity",
+      "design-system"
+    ],
+    "description": "Font tiêu đề, font nội dung."
+  },
+  {
+    "id": "usp",
+    "parent": "positioning",
+    "paths": {
+      "marketing": 4
+    },
+    "type": "Asteroid",
+    "cluster": "Strategy Core",
+    "title": "USP (Lợi điểm bán hàng độc nhất)",
+    "subtitle": "Unique",
+    "icon": "fingerprint",
+    "hexColor": "#8B5CF6",
+    "bentoSize": "Small",
+    "summary": "Điều khiến sản phẩm của bạn khác biệt và tốt hơn đối thủ.",
+    "pGroup": null,
+    "sortingContext": "STRAT",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Strategy",
+      "Differentiation"
+    ],
+    "landmarks": [
+      "unique-benefit",
+      "compelling-proof"
+    ],
+    "satellites": [
+      "slogan",
+      "elevator-pitch"
+    ],
+    "crosslinks": [
+      "differentiation",
+      "value-proposition",
+      "brand-promise"
+    ],
+    "description": "Unique Selling Proposition."
+  },
+  {
+    "id": "ux-design",
+    "parent": "design",
+    "paths": {
+      "branding": 3,
+      "creative": 3
+    },
+    "type": "Method",
+    "cluster": "Customer & Brand",
+    "title": "UX Design",
+    "subtitle": "User Experience",
+    "icon": "mouse-pointer",
+    "hexColor": "#BE185D",
+    "bentoSize": "Small",
+    "summary": "Thiết kế trải nghiệm người dùng tối ưu và trực quan.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.7",
+    "tags": [
+      "Design",
+      "Tech"
+    ],
+    "landmarks": [
+      "visual-hierarchy",
+      "ui-design"
+    ],
+    "satellites": [
+      "usability",
+      "accessibility"
+    ],
+    "crosslinks": [
+      "customer-journey",
+      "satisfaction"
+    ],
+    "description": "Thiết kế trải nghiệm người dùng, UX, UI, tương tác."
+  },
+  {
+    "id": "unboxing-experience",
+    "parent": "packaging-design",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Unboxing Experience",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Unboxing Experience trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "anticipation",
+      "reveal",
+      "delight"
+    ],
+    "satellites": [
+      "packaging-layers",
+      "personal-note"
+    ],
+    "crosslinks": [
+      "packaging-design",
+      "cx",
+      "social-sharing"
+    ],
+    "description": ""
+  },
+  {
+    "id": "usability-testing",
+    "parent": "ux-design",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Usability Testing",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Usability Testing trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "moderated-testing",
+      "unmoderated-testing",
+      "tasks"
+    ],
+    "satellites": [
+      "metrics",
+      "observations"
+    ],
+    "crosslinks": [
+      "ux-design",
+      "user-research",
+      "cro"
+    ],
+    "description": ""
+  },
+  {
+    "id": "user-research",
+    "parent": "ux-design",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "User Research",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về User Research trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "interviews",
+      "usability-testing",
+      "surveys"
+    ],
+    "satellites": [
+      "personas",
+      "journey-mapping"
+    ],
+    "crosslinks": [
+      "ux-design",
+      "product-development",
+      "insight"
+    ],
+    "description": ""
+  },
+  {
+    "id": "value-proposition",
+    "parent": "positioning",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Value Proposition",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Value Proposition trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "functional-value",
+      "emotional-value",
+      "social-value"
+    ],
+    "satellites": [
+      "value-map"
+    ],
+    "crosslinks": [
+      "customer-profile",
+      "product-market-fit",
+      "benefits"
+    ],
+    "description": ""
+  },
+  {
+    "id": "values",
+    "parent": "culture",
+    "paths": {
+      "branding": 3,
+      "business": 3
+    },
+    "type": "Concept",
+    "cluster": "Customer & Brand",
+    "title": "Giá trị (Values)",
+    "subtitle": "Core Beliefs",
+    "icon": "heart",
+    "hexColor": "#F43F5E",
+    "bentoSize": "Small",
+    "summary": "Niềm tin cốt lõi và tiêu chuẩn đạo đức định hướng hành vi.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.7",
+    "tags": [
+      "Culture",
+      "Core"
+    ],
+    "landmarks": [
+      "norms",
+      "rituals"
+    ],
+    "satellites": [
+      "beliefs",
+      "ethics"
+    ],
+    "crosslinks": [
+      "corporate-culture",
+      "brand-values"
+    ],
+    "description": "Giá trị cốt lõi, niềm tin, tiêu chuẩn đạo đức."
+  },
+  {
+    "id": "video-content",
+    "parent": "content-marketing",
+    "paths": {
+      "marketing": 6,
+      "digital": 4
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Video Content",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Video Content trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "script",
+      "storyboard",
+      "editing"
+    ],
+    "satellites": [
+      "thumbnail",
+      "captions"
+    ],
+    "crosslinks": [
+      "youtube",
+      "social-media",
+      "engagement"
+    ],
+    "description": ""
+  },
+  {
+    "id": "video",
+    "parent": "content-marketing",
+    "paths": {
+      "marketing": 4,
+      "digital": 3
+    },
+    "type": "Asteroid",
+    "cluster": "Content",
+    "title": "Video",
+    "subtitle": "Visual",
+    "icon": "video",
+    "hexColor": "#F59E0B",
+    "bentoSize": "Small",
+    "summary": "Nội dung định dạng video.",
+    "pGroup": null,
+    "sortingContext": "CONTENT",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Content",
+      "Visual"
+    ],
+    "landmarks": [
+      "short-form",
+      "long-form",
+      "live-streaming"
+    ],
+    "satellites": [
+      "engagement",
+      "storytelling"
+    ],
+    "crosslinks": [
+      "youtube",
+      "social-media",
+      "visual-content"
+    ],
+    "description": "Short-form vs Long-form.\n```"
+  },
+  {
+    "id": "visual-hierarchy",
+    "parent": "design",
+    "paths": {
+      "branding": 3,
+      "creative": 3
+    },
+    "type": "Method",
+    "cluster": "Customer & Brand",
+    "title": "Phân cấp Thị giác (Visual Hierarchy)",
+    "subtitle": "Order of Importance",
+    "icon": "layer-group",
+    "hexColor": "#EC4899",
+    "bentoSize": "Small",
+    "summary": "Sắp xếp các yếu tố thiết kế để dẫn dắt mắt người xem.",
+    "pGroup": null,
+    "sortingContext": "BRAND",
+    "bias": {},
+    "BRAND": "0.7",
+    "tags": [
+      "Design",
+      "Visual"
+    ],
+    "landmarks": [
+      "ux-design",
+      "layout"
+    ],
+    "satellites": [
+      "contrast",
+      "scale"
+    ],
+    "crosslinks": [
+      "attention",
+      "perception"
+    ],
+    "description": "Phân cấp thị giác, trật tự quan trọng, dẫn dắt mắt, bố cục."
+  },
+  {
+    "id": "voluntary-churn",
+    "parent": "churn-rate",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Voluntary Churn",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Voluntary Churn trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "dissatisfaction",
+      "better-alternatives"
+    ],
+    "satellites": [
+      "exit-surveys",
+      "price-sensitivity"
+    ],
+    "crosslinks": [
+      "churn-rate",
+      "retention",
+      "competitor-analysis"
+    ],
+    "description": ""
+  },
+  {
+    "id": "white-space",
+    "parent": "visual-hierarchy",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "White Space",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về White Space trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "macro-white-space",
+      "micro-white-space"
+    ],
+    "satellites": [
+      "breathing-room",
+      "focus"
+    ],
+    "crosslinks": [
+      "layout",
+      "minimalism",
+      "readability"
+    ],
+    "description": ""
+  },
+  {
+    "id": "wireframing",
+    "parent": "ux-design",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Wireframing",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Wireframing trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "low-fidelity",
+      "high-fidelity",
+      "layout"
+    ],
+    "satellites": [
+      "sketching",
+      "user-flow"
+    ],
+    "crosslinks": [
+      "prototyping",
+      "ux-design",
+      "ia"
+    ],
+    "description": ""
+  },
+  {
+    "id": "work-life-balance",
+    "parent": "employee-engagement",
+    "paths": {
+      "marketing": 6
+    },
+    "type": "Element",
+    "cluster": "Expansion",
+    "title": "Work-Life Balance",
+    "subtitle": "Concept",
+    "icon": "circle",
+    "hexColor": "#94A3B8",
+    "bentoSize": "Small",
+    "summary": "Chi tiết về Work-Life Balance trong hệ thống Marketing.",
+    "pGroup": null,
+    "sortingContext": "EXPANSION",
+    "bias": {},
+    "EXPANSION": "0.5",
+    "tags": [
+      "Expansion",
+      "Detail"
+    ],
+    "landmarks": [
+      "flexibility",
+      "well-being",
+      "boundaries"
+    ],
+    "satellites": [
+      "burnout-prevention",
+      "retention"
+    ],
+    "crosslinks": [
+      "culture",
+      "employee-experience",
+      "productivity"
+    ],
+    "description": ""
+  },
+  {
+    "id": "fmri",
+    "parent": "neuromarketing",
+    "paths": {
+      "marketing": 4,
+      "branding": 4
+    },
+    "type": "Asteroid",
+    "cluster": "Customer & Brand",
+    "title": "fMRI",
+    "subtitle": "Scan",
+    "icon": "brain",
+    "hexColor": "#8B5CF6",
+    "bentoSize": "Small",
+    "summary": "Quét não để thấy vùng nào được kích hoạt.",
+    "pGroup": null,
+    "sortingContext": "CB",
+    "bias": {},
+    "MKT": "0.8",
+    "tags": [
+      "Neuro",
+      "Tech"
+    ],
+    "landmarks": [
+      "blood-flow",
+      "brain-activity"
+    ],
+    "satellites": [
+      "emotional-response",
+      "decision-making"
+    ],
+    "crosslinks": [
+      "neuromarketing",
+      "neuroscience",
+      "research-making"
+    ],
+    "description": "Độ phân giải không gian cao, chi phí rất cao.\n```"
+  }
+]

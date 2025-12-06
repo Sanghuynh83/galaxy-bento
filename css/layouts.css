@@ -1,0 +1,18 @@
+/* --- LAYOUT SPECIFIC --- */
+
+/* BENTO CLUSTER LABELS */
+.cluster-label {
+    position: absolute;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: rgba(255, 255, 255, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 8px 16px;
+    border-radius: 100px;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(4px);
+    pointer-events: none;
+    z-index: 0;
+}
